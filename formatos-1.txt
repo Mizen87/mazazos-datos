@@ -30,7 +30,7 @@ C	Negate	m12	69	U	2	N
 C	Hallowed Fountain	rna	251	WU	0	L
 C	Restless Reef	lci	282	UB	0	L
 C	Shoot the Sheriff	otj	106	B	2	N
-C	Sapling Nursery	pecl	192p	G	8	N
+C	Sapling Nursery	ecl	192	G	8	N
 C	Day of Judgment	m11	12	W	4	N
 C	Shipwreck Marsh	fra	189	UB	0	L
 C	Emeritus of Ideation // Ancestral Recall	sos	45	U	5	C
@@ -92,13 +92,13 @@ C	Kaito, Bane of Nightmares	dsk	220	UB	4	N
 C	Stomping Ground	trk	299	RG	0	L
 C	Gene Pollinator	eoe	186	G	1	C
 C	Sear	ecl	154	R	2	N
-C	Three Steps Ahead	mar	62	U	1	N
-C	Enduring Curiosity	pdsk	51p	U	4	C
+C	Three Steps Ahead	otj	75	U	1	N
+C	Enduring Curiosity	dsk	51	U	4	C
 C	Floodpits Drowner	dsk	59	U	2	C
 C	Lunar Convocation	blb	223	WB	2	N
 C	Spyglass Siren	plst	LCI-78	U	1	C
 C	Captain Marvel, Earth's Protector	msh	11	W	5	C
-C	Overlord of the Balemurk	pdsk	113p	B	5	C
+C	Overlord of the Balemurk	dsk	113	B	5	C
 C	Starscape Cleric	blb	116	B	2	C
 C	We Say Thee Nay!	msh	82	U	2	N
 C	Dream Beavers	tmt	62	B	1	C
@@ -106,7 +106,7 @@ C	Impractical Joke	sos	119	R	1	N
 C	Sheltered by Ghosts	plst	DSK-30	W	2	N
 C	Blooming Marsh	otj	266	BG	0	L
 C	Great Hall of the Biblioplex	sos	257		0	L
-C	Uldaros Theorix	pfra	159p	UB	6	C
+C	Uldaros Theorix	fra	159	UB	6	C
 C	Carnivorous Cultivator // Enroot	fra	100	G	2	C
 C	Inspiring Vantage	otj	269	WR	0	L
 C	Sunspine Lynx	blb	155	R	4	C
@@ -121,7 +121,7 @@ C	Biotech Specialist	eoe	214	RG	2	C
 C	Concealed Courtyard	kld	245	WB	0	L
 C	Countersculpt	fra	25	U	2	N
 C	Eddymurk Crab	blb	48	U	7	C
-C	Haliya, Guided by Light	peoe	19p	W	3	C
+C	Haliya, Guided by Light	eoe	19	W	3	C
 C	Momo, Friendly Flier	tla	29	W	1	C
 C	Professor Dellian Fel	sos	214	BG	4	N
 C	Theorist's Sanctum	fra	191	U	0	L
@@ -133,7 +133,7 @@ C	Curious Farm Animals	tla	14	W	1	C
 C	Fountainport	plst	BLB-253		0	L
 C	Get Out	dsk	60	U	2	N
 C	Shattered Sanctum	sos	260	WB	0	L
-C	Liliana the Faultless	pfra	200p	W	1	C
+C	Liliana the Faultless	fra	200	W	1	C
 C	Traumatic Critique	sos	239	UR	2	N
 C	Broadside Barrage	dft	192	UR	3	N
 C	Amalia Benavides Aguirre	lci	221	WB	2	C
@@ -143,7 +143,7 @@ C	Hard-Hitting Question	mkm	164	G	1	N
 C	Hinterland Sanctifier	fdn	730	W	1	C
 C	Jace's Machinations	fra	32	U	3	N
 C	Sphinx of False Conclusions	fra	40	U	4	C
-C	Moseo, Vein's New Dean	psos	91p	B	3	C
+C	Moseo, Vein's New Dean	sos	91	B	3	C
 C	Qarsi Revenant	tdm	86	B	3	C
 C	Enlightened Confidant	fra	5	W	2	C
 C	Pyrrhic Strike	ecl	30	W	3	N
@@ -157,9 +157,9 @@ C	Quantum Riddler	eoe	72	U	5	C
 C	Ultima	fin	38	W	5	N
 C	Elspeth, Storm Slayer	tdm	11	W	5	N
 C	Flashback	sos	115	R	1	N
-C	Karn, Argent Defender	pfra	279p		2	C
+C	Karn, Argent Defender	fra	279		2	C
 C	Tablet of Discovery	sos	132	R	3	N
-C	Vren, the Relentless	pblb	239p	UB	4	C
+C	Vren, the Relentless	blb	239	UB	4	C
 C	Abandoned Air Temple	tla	263	W	0	L
 C	Guiding Hydra	fra	11	W	1	C
 C	Jeskai Revelation	tdm	196	WUR	7	N
@@ -185,7 +185,7 @@ C	Sage of the Skies	tdm	22	W	3	C
 C	Spider-Sense	spm	46	U	2	N
 C	Starfield Shepherd	eoe	37	W	5	C
 C	Nurturing Pixie	otj	20	W	1	C
-C	Authority of the Consuls	plst	KLD-5	W	1	N
+C	Authority of the Consuls	fic	232	W	1	N
 C	Into the Flood Maw	blb	52	U	1	N
 C	Maelstrom Pulse	m3c	269	BG	3	N
 C	Yuriko, Hope from the Shadows	fra	226	U	1	C
@@ -231,7 +231,7 @@ C	Beza, the Bounding Spring	blb	2	W	4	C
 C	Engineered Explosives	trk	264		0	N
 C	Magmatic Hellkite	tdm	111	R	4	C
 C	North Wind Avatar	tmt	162	UR	5	C
-C	Requisition Raid	soa	10	W	1	N
+C	Requisition Raid	otj	26	W	1	N
 C	Sarkhan, Dragon Ascendant	fdc	172	R	2	C
 C	Thornspire Verge	dsk	270	RG	0	L
 C	Vraska's Final Mercy	fra	71	B	2	N
@@ -258,7 +258,7 @@ C	Clay-Fired Bricks // Cosmium Kiln	lci	6	W	2	N
 C	Decorum Dissertation	sos	78	B	5	N
 C	Iridescent Vinelasher	blb	99	B	1	C
 C	Lavaspur Boots	otj	243		1	N
-C	The Irencrag	pwoe	248p		2	N
+C	The Irencrag	woe	248		2	N
 C	Basilisk Collar	plst	2XM-233		1	N
 C	Cryptic Caves	fdn	686		0	L
 C	Dwarven Mauler	hob	95	R	1	C
@@ -289,14 +289,14 @@ C	Dawn's Truce	blb	9	W	2	N
 C	Dragonhawk, Fate's Tempest	plst	BLB-132	R	5	C
 C	Georgiou, Terran Emperor	trk	110	B	6	C
 C	Pyroclasm	10e	222	R	2	N
-C	Return the Favor	soa	47	R	2	N
+C	Return the Favor	plst	OTJ-142	R	2	N
 C	Rockface Village	blb	259	R	0	L
 C	The End	woe	87	B	4	N
 C	Twinned Vision	fra	157	UR	2	N
 C	Bushwhack	fdn	215	G	1	N
 C	Fomori Vault	big	29		0	L
 C	Plunder the Trollshaws	hob	51	U	2	N
-C	Shared Roots	soa	58	G	2	N
+C	Shared Roots	tla	196	G	2	N
 C	Stingerquill Charm	fra	150	BR	2	N
 C	Vibrant Outburst	sos	240	UR	2	N
 C	Avatar's Wrath	tla	12	W	4	N
@@ -348,7 +348,7 @@ C	Cathar Commando	mid	10	W	2	C
 C	Chandra, Spark Hunter	dft	116	R	4	N
 C	Dreadmaw's Ire	lci	147	R	1	N
 C	Emptiness	ecl	222	WB	6	C
-C	Enduring Innocence	pdsk	6p	W	3	C
+C	Enduring Innocence	dsk	6	W	3	C
 C	Feed the Cycle	blb	94	B	2	N
 C	Fireglass Mentor	blb	213	BR	2	C
 C	Haunted Ridge	fra	180	BR	0	L
@@ -377,7 +377,7 @@ C	Thought-Stalker Warlock	blb	118	B	3	C
 C	Ardyn, the Usurper	fin	89	B	8	C
 C	Astelli Reclaimer	eoe	4	W	5	C
 C	Bringer of the Last Gift	lci	94	B	8	C
-C	Carnage, Crimson Chaos	pw25	13	BR	4	C
+C	Carnage, Crimson Chaos	spm	125	BR	4	C
 C	Emeritus of Abundance // Regrowth	sos	145	G	3	C
 C	Gigantic Big Bear	hob	126	G	7	C
 C	Gollum, Riddle Master	hob	70	B	2	C
@@ -395,7 +395,7 @@ C	Captain James T. Kirk	trk	142	R	3	C
 C	Corpses of the Lost	lci	98	B	3	N
 C	Faebloom Trick	fdn	38	U	3	N
 C	Forsaken Miner	otj	88	B	1	C
-C	Laughing Jasper Flint	slp	44	BR	3	C
+C	Laughing Jasper Flint	otj	215	BR	3	C
 C	Marauding Mako	dft	138	R	1	C
 C	Molten Collapse	lci	234	BR	2	N
 C	Multiply by Zero	fra	58	B	2	N
@@ -414,12 +414,12 @@ C	Dissection Practice	sos	79	B	1	N
 C	Emberheart Challenger	blb	133	R	2	C
 C	Geist of Saint Thalia	fra	214	U	2	C
 C	Improvisation Capstone	sos	120	R	7	N
-C	Inti, Seneschal of the Sun	lci	295	R	2	C
+C	Inti, Seneschal of the Sun	lci	156	R	2	C
 C	Long River's Pull	blb	58	U	2	N
 C	Mole Man, Moloid Master	msh	177	G	3	C
 C	Oblivious Bookworm	dsk	225	UG	2	C
-C	Omniscience	m19	65	U	10	N
-C	Samut, Hazoret's Champion	pfra	251p	R	2	C
+C	Omniscience	fdn	161	U	10	N
+C	Samut, Hazoret's Champion	fra	251	R	2	C
 C	Scorching Shot	otj	145	R	2	N
 C	Spectacular Spider-Man	spm	14	W	2	C
 C	Sunset Saboteur	eoe	116	B	2	C
@@ -433,7 +433,7 @@ C	Cosmogrand Zenith	eoe	9	W	3	C
 C	Exorcise	fdc	29	W	2	N
 C	Firdoch Core	ecl	255		3	N
 C	Hardened Academic	sos	194	WR	2	C
-C	Kona, Rescue Beastie	pdsk	187p	G	4	C
+C	Kona, Rescue Beastie	dsk	187	G	4	C
 C	Lightning Strike	msh	142	R	2	N
 C	Monument to Endurance	dft	237		3	N
 C	Ni'Var Science Academy	trk	287	U	0	L
@@ -451,7 +451,7 @@ C	Adagia, Windswept Bastion	eoe	250	W	0	L
 C	Archive Arbiter	fra	167		6	C
 C	Caretaker's Talent	blb	6	W	3	N
 C	Cease // Desist	mkm	246	WBG	8	N
-C	Fear of Missing Out	pdsk	136p	R	2	C
+C	Fear of Missing Out	dsk	136	R	2	C
 C	Gandalf, Goblins' Bane // Flameshape	hob	96	R	3	C
 C	Glimpse the Core	lci	186	G	2	N
 C	Sentinel of the Nameless City	lci	211	G	3	C
@@ -462,8 +462,8 @@ C	Ajani, Outland Chaperone	ecl	4	W	3	N
 C	Archenemy's Charm	eoe	88	B	3	N
 C	Balustrade Wurm	dsk	168	G	5	C
 C	Boltwave	fdn	79	R	1	N
-C	Bristly Bill, Spine Sower	sds	15	G	2	C
-C	Combustion Technique	tla	301	R	2	N
+C	Bristly Bill, Spine Sower	otj	157	G	2	C
+C	Combustion Technique	tla	128	R	2	N
 C	Dreamroot Cascade	who	273	UG	0	L
 C	Environmental Scientist	sos	147	G	2	C
 C	Fanatical Firebrand	fdn	195	R	1	C
@@ -483,7 +483,7 @@ C	Theorix Annex	fra	192	UB	0	L
 C	Ugin, Eye of the Storms	tdm	1		7	N
 C	Underground Mortuary	mkm	271	BG	0	L
 C	Way of the Paradox	fra	267	G	3	N
-C	Ajani's Anguish	pfra	72p	R	1	N
+C	Ajani's Anguish	fra	72	R	1	N
 C	Arachne, Psionic Weaver	spm	2	W	3	C
 C	Assassin's Trophy	mkm	187	BG	2	N
 C	Captain America, Super-Soldier	msh	9	W	3	C
@@ -494,7 +494,7 @@ C	Elegant Parlor	mkm	260	WR	0	L
 C	Extrapolate the Impossible	fra	55	B	2	N
 C	Feed the Swarm	scd	77	B	2	N
 C	Garruk, Curse Breaker	fra	259	G	5	N
-C	Gideon's Memorial	pfra	198p	W	2	N
+C	Gideon's Memorial	fra	198	W	2	N
 C	Goldvein Hydra	soc	270	G	1	C
 C	Great Divide Guide	tla	181	G	2	C
 C	Heartwood Crafter // Soul Tether	fra	105	RG	1	C
@@ -527,9 +527,9 @@ C	Gollum the Abandoned	hob	72	B	2	C
 C	Hide on the Ceiling	spm	32	U	1	N
 C	Iroh's Demonstration	tla	141	R	2	N
 C	Jace, Reality Sculptor	fra	216	U	5	N
-C	Jadzia Dax, Living Legacy	trk	352	G	2	C
+C	Jadzia Dax, Living Legacy	trk	204	G	2	C
 C	Leyline of Resonance	dsk	143	R	4	N
-C	Lord Skitter, Sewer King	slz	46	B	3	C
+C	Lord Skitter, Sewer King	woe	97	B	3	C
 C	Molten-Core Maestro	sos	125	R	2	C
 C	No Admittance	fra	89	R	2	N
 C	Overlord of the Mistmoors	frc	29	W	7	C
@@ -553,7 +553,7 @@ C	Timeline Culler	eoe	121	B	2	C
 C	Tragic Trajectory	eoe	122	B	1	N
 C	Unflinching Hortimancer	fra	23	W	2	C
 C	Virtue of Persistence // Locthwain Scorn	woe	115	B	7	N
-C	Warleader's Call	mkm	242	WR	3	N
+C	Warleader's Call	trc	483	WR	3	N
 C	Warmaker Gunship	eoe	167	R	3	N
 C	Aang, at the Crossroads // Aang, Destined Savior	tla	203	WUG	5	C
 C	Adventurer's Inn	fin	271		0	L
@@ -584,7 +584,7 @@ C	Duelist of the Mind	otj	45	U	2	C
 C	Eddie Brock // Venom, Lethal Protector	spm	55	BRG	3	C
 C	Elektra, Daughter of the Hand	msh	97	B	4	C
 C	Emergency Phytomedic // Seed Suture	fra	130	WG	1	C
-C	Emrakul, the Exigent Doom	pfra	1p		10	C
+C	Emrakul, the Exigent Doom	fra	1		10	C
 C	Essence Scatter	sos	47	U	2	N
 C	Eumidian Terrabotanist	eoe	180	G	2	C
 C	Federation Outpost	trk	282	W	0	L
@@ -592,7 +592,7 @@ C	Fiery Annihilation	fdn	86	R	3	N
 C	Flitterwing Nuisance	ecl	48	U	1	C
 C	Formidable Commons	fra	178	BG	0	L
 C	Frontline Rush	tdm	186	WR	2	N
-C	Frostcliff Siege	ptdm	187p	UR	3	N
+C	Frostcliff Siege	tdm	187	UR	3	N
 C	Gathering Place	msh	266	WG	0	L
 C	Generous Revival	fra	8	W	3	N
 C	Ghitu Lavarunner	fdn	623	R	1	C
@@ -608,9 +608,9 @@ C	Last Gasp	jmp	247	B	2	N
 C	Leonardo, Cutting Edge	tmt	15	W	2	C
 C	Liliana, Dreadhorde General	war	97	B	6	N
 C	Long Goodbye	mkm	92	B	2	N
-C	Lorehold, the Historian	psos	201p	WR	5	C
+C	Lorehold, the Historian	sos	201	WR	5	C
 C	Lupinflower Village	blb	256	W	0	L
-C	Malcolm, Alluring Scoundrel	plci	63p	U	2	C
+C	Malcolm, Alluring Scoundrel	lci	63	U	2	C
 C	Mathemagics	sos	58	U	2	N
 C	Memory Trap	fra	15	W	3	N
 C	Mindseeker Oculus	fra	33	U	3	C
@@ -652,10 +652,10 @@ C	Valgavoth's Lair	dsk	271		0	L
 C	Vigorbloom Vanguard // Seed Suture	fra	161	WG	2	C
 C	Violent Echoes	fra	95	R	4	N
 C	Way of the Mentor	fra	208	W	3	N
-C	Weapons Manufacturing	peoe	168p	R	2	N
+C	Weapons Manufacturing	eoe	168	R	2	N
 C	Wildfire Wickerfolk	dsk	239	RG	2	C
-C	Aclazotz, Deepest Betrayal // Temple of the Dead	lci	316	B	5	C
-C	Aerid Konstrari	pfra	121p	RG	4	C
+C	Aclazotz, Deepest Betrayal // Temple of the Dead	lci	88	B	5	C
+C	Aerid Konstrari	fra	121	RG	4	C
 C	Airbender Ascension	tla	6	W	2	N
 C	Ancient Cornucopia	plst	BIG-16	G	3	N
 C	Anim Pakal, Thousandth Moon	plst	LCI-223	WR	3	C
@@ -680,10 +680,10 @@ C	Craftwork Crusher	fra	127	RG	7	C
 C	Danitha, Sword of Hope	fra	196	W	3	C
 C	Dark Confidant	2xm	81	B	2	C
 C	Dark Fortress	msh	264	BR	0	L
-C	Demonic Pact	ori	92	B	4	N
+C	Demonic Pact	fdn	602	B	4	N
 C	Devastating Onslaught	eoe	132	R	1	N
-C	Dracogenesis	ptdm	105p	R	8	N
-C	Dyadrine, Synthesis Amalgam	peoe	216p	WG	2	C
+C	Dracogenesis	tdm	105	R	8	N
+C	Dyadrine, Synthesis Amalgam	eoe	216	WG	2	C
 C	Dáin Ironfoot	hob	91	R	3	C
 C	Ethereal Armor	plst	Q06-2	W	1	N
 C	Extinguisher Battleship	eoe	242		8	N
@@ -715,7 +715,7 @@ C	Konstrari Annex	fra	183	RG	0	L
 C	Koth of the Homestead	fra	199	W	3	C
 C	Legion Extruder	big	12	R	2	N
 C	Leonardo's Technique	tmt	18	W	4	N
-C	Liliana the Repentant	pfra	231p	B	2	C
+C	Liliana the Repentant	fra	231	B	2	C
 C	Lorehold Charm	sos	200	WR	2	N
 C	Lost in the Maze	mkm	64	U	2	N
 C	Lush Portico	mkm	263	WG	0	L
@@ -752,7 +752,7 @@ C	Secluded Starforge	eoe	257		0	L
 C	Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel	fin	115	B	3	C
 C	Shadowy Backstreet	mkm	268	WB	0	L
 C	Singularity Rupture	eoe	228	UB	6	N
-C	Smuggler's Surprise	potj	180p	G	1	N
+C	Smuggler's Surprise	otj	180	G	1	N
 C	Solve for Disappointment	fra	67	B	2	N
 C	Sorceress's Schemes	fin	159	R	4	N
 C	Sorcerous Spyglass	lci	261		2	N
@@ -769,7 +769,7 @@ C	Titanbones, Towering Heart	fra	266	G	4	C
 C	Training Compound	msh	275	RG	0	L
 C	Traveling Chocobo	fin	210	G	3	C
 C	Unstoppable Slasher	dsk	119	B	3	C
-C	Valgavoth, Terror Eater	pdsk	120p	B	9	C
+C	Valgavoth, Terror Eater	dsk	120	B	9	C
 C	Vibrance	ecl	249	RG	5	C
 C	Vigorbloom Annex	fra	194	WG	0	L
 C	Violent Urge	dsk	164	R	1	N
@@ -780,7 +780,7 @@ C	Way of the Healer	fra	207	W	4	N
 C	Way of the Mind Sculptor	fra	224	U	5	N
 C	Winter, Tormented Loner	fra	240	B	3	C
 C	Withering Curse	sos	105	B	3	N
-C	Banishing Light	blb	1	W	3	N
+C	Banishing Light	eoe	6	W	3	N
 C	Dauntless Scrapbot	eoe	237		3	C
 C	Hexhaven Battalion	fra	12	W	6	N
 C	Mabel, Bitter Recluse	fra	233	B	1	C
@@ -803,17 +803,17 @@ C	Airbender's Reversal	tla	7	W	2	N
 C	Hope Estheim	fin	226	WU	2	C
 C	Katara, the Fearless	tla	230	WUG	3	C
 C	Nature's Rhythm	tdm	150	G	2	N
-C	The Seriema	peoe	35p	W	3	N
+C	The Seriema	eoe	35	W	3	N
 C	Blossom-Blessed Angel // Seed Suture	fra	3	WG	4	C
 C	Edgar, Moonlit Sovereign	fra	257	G	5	C
 C	Your Fate Ends Here	fra	24	W	3	N
-C	Puppet Crafting	pfra	111p	G	2	N
+C	Puppet Crafting	fra	111	G	2	N
 C	Overprotect	plst	BLB-185	G	2	N
 C	Cenote Scout	lci	178	G	1	C
 C	Summon: Brynhildr	fin	160	R	2	C
 C	Murmuring Volume	fra	174		3	N
-C	Tinybones, the Pickpocket	potj	109p	B	1	C
-C	Tinybones Joins Up	potj	108p	B	1	N
+C	Tinybones, the Pickpocket	plst	OTJ-109	B	1	C
+C	Tinybones Joins Up	otj	108	B	1	N
 C	Heraldic Banner	plst	ELD-222		3	N
 C	Oroku Saki, Shredder Rising	tmt	68	B	3	C
 C	Mind into Matter	sos	202	UG	2	N
@@ -824,9 +824,9 @@ C	Scene of the Crime	mkm	267		0	L
 C	Page, Loose Leaf	sos	250		2	C
 C	Commune with Beavers	fin	182	G	1	N
 C	Railway Brawler	otj	175	G	5	C
-C	Angelic Destiny	plst	M12-3	W	4	N
+C	Angelic Destiny	fdn	565	W	4	N
 C	Entity Tracker	dsk	53	U	3	C
-C	Silent Hallcreeper	pdsk	72p	U	2	C
+C	Silent Hallcreeper	dsk	72	U	2	C
 C	Gremlin Tamer	dsk	215	WU	2	C
 C	Quill-Blade Laureate // Twofold Intent	sos	27	W	2	C
 C	Skyward Spider	spm	146	WU	2	C
@@ -838,7 +838,7 @@ C	Grim Repriser	fra	136	BR	2	C
 C	Screeching Soulbreaker	fra	65	B	3	C
 C	Wrath of the Bloodmane	fra	96	R	3	N
 C	Catharsis	ecl	209	WR	6	C
-C	Maha, Its Feathers Night	pblb	100p	B	5	C
+C	Maha, Its Feathers Night	blb	100	B	5	C
 C	Eclipsed Realms	ecl	263		0	L
 C	Ygra, Eater of All	blb	241	BG	5	C
 C	Conspiracy Unraveler	mkm	47	U	7	C
@@ -849,7 +849,7 @@ C	Step Between Worlds	otj	70	U	5	N
 C	Season of Weaving	blb	68	U	6	N
 C	Quandrix Charm	sos	217	UG	2	N
 C	Emet-Selch, Unsundered // Hades, Sorcerer of Eld	fin	218	UB	3	C
-C	Kitsa, Otterball Elite	pblb	54p	U	2	C
+C	Kitsa, Otterball Elite	plst	BLB-54	U	2	C
 C	Manifold Mouse	blb	143	R	2	C
 C	The Duras Sisters	trk	235	BR	2	C
 C	Quark's Bar	trk	292	R	0	L
@@ -866,16 +866,16 @@ C	Say Its Name	dsk	197	G	2	N
 C	Drag to the Roots	dsk	213	BG	4	N
 C	Thoughtseize	ths	107	B	1	N
 C	Fatal Push	plst	AER-57	B	1	N
-C	Otawara, Soaring City	pneo	271p	U	0	L
-C	Takenuma, Abandoned Mire	pneo	278p	B	0	L
+C	Otawara, Soaring City	neo	271	U	0	L
+C	Takenuma, Abandoned Mire	neo	278	B	0	L
 C	Change the Equation	mom	50	U	2	N
 C	Mystical Dispute	mb2	31	U	3	N
-C	Eiganjo, Seat of the Empire	pneo	268p	W	0	L
+C	Eiganjo, Seat of the Empire	neo	268	W	0	L
 C	Riverglide Pathway // Lavaglide Pathway	plst	ZNR-264	UR	0	L
 C	Fiery Impulse	plst	ORI-145	R	1	N
 C	Vanishing Verse	soc	335	WB	2	N
 C	Unlicensed Hearse	snc	246		2	N
-C	Boseiju, Who Endures	pneo	266p	G	0	L
+C	Boseiju, Who Endures	neo	266	G	0	L
 C	Urborg, Tomb of Yawgmoth	plc	165		0	L
 C	Mutavault	trc	542		0	L
 C	Fable of the Mirror-Breaker // Reflection of Kiki-Jiki	neo	141	R	3	N
@@ -883,7 +883,7 @@ C	Consider	mb2	25	U	1	N
 C	Darkslick Shores	som	226	UB	0	L
 C	Abrupt Decay	mb2	78	BG	2	N
 C	Brazen Borrower // Petty Theft	soc	190	U	3	C
-C	Greasefang, Okiba Boss	pneo	220p	WB	3	C
+C	Greasefang, Okiba Boss	neo	220	WB	3	C
 C	Parhelion II	war	24	W	8	N
 C	Anger of the Gods	ths	112	R	3	N
 C	Dovin's Veto	war	193	WU	2	N
@@ -891,7 +891,7 @@ C	Go Blank	plst	STX-72	B	3	N
 C	Temporary Lockdown	dmu	36	W	3	N
 C	Sokenzan, Crucible of Defiance	neo	276	R	0	L
 C	Blackcleave Cliffs	som	224	BR	0	L
-C	Yorion, Sky Nomad	mul	64	WU	5	C
+C	Yorion, Sky Nomad	mb2	94	WU	5	C
 C	March of Otherworldly Light	neo	28	W	1	N
 C	Stubborn Denial	ktk	56	U	1	N
 C	Hall of Storm Giants	afr	257	U	0	L
@@ -902,7 +902,7 @@ C	Narset, Parter of Veils	mb2	32	U	3	N
 C	Redcap Melee	eld	135	R	1	N
 C	The Wandering Emperor	neo	42	W	4	N
 C	Deadly Dispute	msc	794	B	2	N
-C	Sheoldred, the Apocalypse	sds	11	B	4	C
+C	Sheoldred, the Apocalypse	dmu	107	B	4	C
 C	Ashiok, Dream Render	war	228	UB	3	N
 C	Divide by Zero	plst	STX-41	U	3	N
 C	Brightclimb Pathway // Grimclimb Pathway	znr	259	WB	0	L
@@ -913,7 +913,7 @@ C	Supreme Verdict	trc	480	WU	4	N
 C	Shivan Reef	frc	83	UR	0	L
 C	Teferi, Hero of Dominaria	mb2	90	WU	5	N
 C	Seachrome Coast	blc	328	WU	0	L
-C	Geier Reach Sanitarium	emn	203		0	L
+C	Geier Reach Sanitarium	c19	246		0	L
 C	Invoke Despair	neo	101	B	5	N
 C	Sokka's Haiku	tla	71	U	5	N
 C	Guardian of New Benalia	dmu	19	W	2	C
@@ -921,7 +921,7 @@ C	Mox Amber	dom	224		0	N
 C	Clearwater Pathway // Murkwater Pathway	znr	260	UB	0	L
 C	Fleeting Spirit	vow	14	W	2	C
 C	Pop Quiz	stx	49	U	3	N
-C	Proft's Eidetic Memory	pmkm	67p	U	2	N
+C	Proft's Eidetic Memory	mkm	67	U	2	N
 C	The Mycosynth Gardens	eoc	168		0	L
 C	Volcanic Spite	plst	MOM-170	R	2	N
 C	Lightning Axe	inr	162	R	1	N
@@ -937,7 +937,7 @@ C	Prismari Command	tdc	299	UR	3	N
 C	Mayhem Devil	plst	WAR-204	BR	3	C
 C	Professor of Symbology	stx	24	W	2	C
 C	Stormchaser's Talent	blb	75	U	1	N
-C	Atraxa, Grand Unifier	pone	196p	WUBG	7	C
+C	Atraxa, Grand Unifier	one	196	WUBG	7	C
 C	Deduce	mkm	52	U	2	N
 C	Enter the Avatar State	tla	18	W	1	N
 C	Stormwing Entity	m21	73	U	5	C
@@ -954,11 +954,11 @@ C	Cleansing Wildfire	znr	137	R	2	N
 C	Fires of Victory	dmu	123	UR	2	N
 C	Hullbreaker Horror	vow	63	U	7	C
 C	Treasure Cruise	uma	79	U	8	N
-C	Graveyard Trespasser // Graveyard Glutton	mid	290	B	3	C
+C	Graveyard Trespasser // Graveyard Glutton	mid	104	B	3	C
 C	Aether Gust	m20	42	U	2	N
 C	Arclight Phoenix	grn	91	R	4	C
 C	Cavalier of Thorns	ecc	100	G	5	C
-C	Emrakul, the Promised End	emn	6		13	C
+C	Emrakul, the Promised End	inr	5		13	C
 C	Kiora, Behemoth Beckoner	plst	WAR-232	UG	3	N
 C	Lair of the Hydra	m3c	353	G	0	L
 C	Leyline of the Guildpact	mkm	217	WUBRG	4	N
@@ -982,11 +982,11 @@ C	Ozai's Cruelty	tla	113	B	3	N
 C	Chandra, Awakened Inferno	cmm	875	R	6	N
 C	Thassa's Oracle	mb2	175	U	2	C
 C	Cache Grab	blb	167	G	2	N
-C	Elesh Norn, Mother of Machines	pone	10p	W	5	C
+C	Elesh Norn, Mother of Machines	plst	ONE-10	W	5	C
 C	Eyetwitch	stx	70	B	1	C
 C	Irrigated Farmland	cmm	1005	WU	0	L
 C	This Town Ain't Big Enough	otj	74	U	5	N
-C	Shark Typhoon	dsc	127	U	6	N
+C	Shark Typhoon	frc	44	U	6	N
 C	Narset's Reversal	war	62	U	2	N
 C	Blightstep Pathway // Searstep Pathway	khm	252	BR	0	L
 C	Bloodtithe Harvester	inr	233	BR	2	C
@@ -999,7 +999,7 @@ C	Shrapnel Blast	mrd	106	R	2	N
 C	Underground River	trc	575	UB	0	L
 C	Scavenger's Talent	blb	111	B	1	N
 C	Momentum Breaker	dft	97	B	2	N
-C	Thalia, Guardian of Thraben	dka	24	W	2	C
+C	Thalia, Guardian of Thraben	vow	38	W	2	C
 C	Brushland	fic	377	WG	0	L
 C	Questing Druid // Seek the Beast	woe	234	RG	2	C
 C	Reckoner Bankbuster	neo	255		2	N
@@ -1020,7 +1020,7 @@ C	Invasion of Ixalan // Belligerent Regisaur	mom	191	G	2	N
 C	Kytheon, Hero of Akros // Gideon, Battle-Forged	ori	23	W	1	C
 C	Lotus Field	soc	385		0	L
 C	Thalia's Lieutenant	c20	103	W	2	C
-C	The Meathook Massacre	inr	387	B	2	N
+C	The Meathook Massacre	inr	122	B	2	N
 C	Caves of Koilos	plst	DMU-244	WB	0	L
 C	Galvanic Iteration	msc	184	UR	2	N
 C	Temporal Trespass	acr	86	U	11	N
@@ -1043,14 +1043,14 @@ C	The Stone Brain	bro	247		2	N
 C	Agadeem's Awakening // Agadeem, the Undercrypt	znr	90	B	3	N
 C	Extraction Specialist	snc	12	W	3	C
 C	Port of Karfell	lcc	347	UB	0	L
-C	Wedding Announcement // Wedding Festivity	inr	453	W	3	N
-C	Basri, Tomorrow's Champion	pdft	3p	W	1	C
+C	Wedding Announcement // Wedding Festivity	inr	51	W	3	N
+C	Basri, Tomorrow's Champion	dft	3	W	1	C
 C	Brotherhood's End	bro	128	R	3	N
 C	Crumbling Vestige	ogw	170		0	L
-C	Lumra, Bellow of the Woods	pblb	183p	G	6	C
+C	Lumra, Bellow of the Woods	blb	183	G	6	C
 C	Scapeshift	mor	136	G	4	N
 C	Shefet Dunes	otc	318	W	0	L
-C	Skrelv, Defector Mite	pone	33p	W	1	C
+C	Skrelv, Defector Mite	one	33	W	1	C
 C	Adarkar Wastes	plst	DMU-243	WU	0	L
 C	Fading Hope	j25	310	U	1	N
 C	Fresh Start	tdm	46	U	2	N
@@ -1058,7 +1058,7 @@ C	Sheoldred's Edict	plst	ONE-108	B	2	N
 C	Needleverge Pathway // Pillarverge Pathway	znr	263	WR	0	L
 C	Oath of Nissa	plst	OGW-140	G	1	N
 C	Spell Queller	emn	189	WU	3	C
-C	Agatha's Soul Cauldron	pwoe	242p		2	N
+C	Agatha's Soul Cauldron	woe	242		2	N
 C	Invasion of Gobakhan // Lightshield Array	mom	22	W	2	N
 C	Ob Nixilis, the Adversary	snc	206	BR	3	N
 C	Liliana of the Veil	dmu	97	B	3	N
@@ -1072,7 +1072,7 @@ C	Brave the Elements	zen	4	W	1	N
 C	Curious Obsession	plst	RIX-35	U	1	N
 C	Echoing Deeps	lci	271		0	L
 C	Extinction Event	plst	IKO-88	B	4	N
-C	Genesis Device	trk	422	G	3	N
+C	Genesis Device	trk	200	G	3	N
 C	Gleeful Demolition	one	134	R	1	N
 C	Novice Inspector	mkm	29	W	1	C
 C	Spectral Sailor	fdn	164	U	1	C
@@ -1094,7 +1094,7 @@ C	Valki, God of Lies // Tibalt, Cosmic Impostor	plst	KHM-114	BR	2	C
 C	Dig Through Time	fic	263	U	8	N
 C	Memorial to Folly	fdc	306	B	0	L
 C	Otherworldly Gaze	dsc	122	U	1	N
-C	Rona, Herald of Invasion // Rona, Tolarian Obliterator	mom	295	UB	2	C
+C	Rona, Herald of Invasion // Rona, Tolarian Obliterator	mom	75	UB	2	C
 C	Surge of Salvation	plst	MOM-41	W	1	N
 C	Temporal Anomaly	trk	302	G	0	L
 C	Containment Priest	m21	13	W	2	C
@@ -1105,7 +1105,7 @@ C	Destroy Evil	msc	128	W	2	N
 C	Gifted Aetherborn	plst	AER-61	B	2	C
 C	Jadzi, Steward of Fate // Oracle's Gift	sos	55	U	3	C
 C	Razorverge Thicket	msc	259	WG	0	L
-C	Shadowspear	pza	17		1	N
+C	Shadowspear	thb	236		1	N
 C	Stitcher's Supplier	m3c	204	B	1	C
 C	Urban Retreat	spm	187	WUG	0	L
 C	Valakut Awakening // Valakut Stoneforge	plst	ZNR-174	R	3	N
@@ -1116,11 +1116,11 @@ C	Q Continuum	trk	290	G	0	L
 C	Retraction Helix	a25	71	U	1	N
 C	Thundertrap Trainer	blb	78	U	2	C
 C	Chandra's Defeat	hou	86	R	1	N
-C	Drana and Linvala	pmom	222p	WB	4	C
-C	Raffine, Scheming Seer	slz	93	WUB	3	C
+C	Drana and Linvala	mom	222	WB	4	C
+C	Raffine, Scheming Seer	snc	213	WUB	3	C
 C	Recruitment Officer	j25	239	W	1	C
 C	Sewer-veillance Cam	tmt	53	U	1	N
-C	Urza's Ruinous Blast	brc	79	W	5	N
+C	Urza's Ruinous Blast	dom	39	W	5	N
 C	Voldaren Thrillseeker	mom	171	R	3	C
 C	Wear // Tear	dgm	135	WR	3	N
 C	Archon of Emeria	mb2	4	W	3	C
@@ -1141,9 +1141,9 @@ C	Ketria Triome	iko	250	URG	0	L
 C	Leyline of Sanctity	m20	26	W	4	N
 C	Super-Soldier Serum	msh	38	W	2	N
 C	Sweltering Suns	scd	160	R	3	N
-C	Teachings of the Archaics	pstx	57p	U	3	N
+C	Teachings of the Archaics	stx	57	U	3	N
 C	Branchloft Pathway // Boulderloft Pathway	znr	258	WG	0	L
-C	Brutal Cathar // Moonrage Brute	mid	286	WR	3	C
+C	Brutal Cathar // Moonrage Brute	mid	7	WR	3	C
 C	Day's Undoing	cmm	85	U	3	N
 C	Gray Merchant of Asphodel	ths	89	B	5	C
 C	Leyline Binding	dmu	24	W	6	N
@@ -1157,9 +1157,9 @@ C	Giada, Font of Hope	fdn	141	W	2	C
 C	Gilded Goose	soc	269	G	1	C
 C	Glasspool Mimic // Glasspool Shore	znr	60	U	3	C
 C	Inspiring Overseer	fdn	736	W	3	C
-C	Kalitas, Traitor of Ghet	ogw	86	B	4	C
+C	Kalitas, Traitor of Ghet	fdc	108	B	4	C
 C	Kayla's Reconstruction	bro	10	W	3	N
-C	Kellan, the Fae-Blooded // Birthright Boon	pwoe	230p	WR	3	C
+C	Kellan, the Fae-Blooded // Birthright Boon	woe	230	WR	3	C
 C	Metallic Rebuke	aer	39	U	3	N
 C	Raugrin Triome	iko	251	WUR	0	L
 C	Resplendent Angel	plst	LCI-32	W	3	C
@@ -1172,10 +1172,10 @@ C	Annihilating Glare	one	80	B	1	N
 C	Castle Garenbrig	eld	240	G	0	L
 C	Hunt for Specimens	stx	73	B	2	N
 C	Kolaghan's Command	m3c	268	BR	3	N
-C	Lier, Disciple of the Drowned	pmid	59p	U	5	C
+C	Lier, Disciple of the Drowned	tdc	157	U	5	C
 C	Pest Summoning	stx	211	BG	3	N
 C	Pithing Needle	mid	257		1	N
-C	Prized Amalgam	2x2	264	UB	3	C
+C	Prized Amalgam	tsr	382	UB	3	C
 C	Remorseful Cleric	soc	164	W	2	C
 C	Spikefield Hazard // Spikefield Cave	znr	166	R	1	N
 C	The Wandering Minstrel	fin	249	WUBRG	2	C
@@ -1194,7 +1194,7 @@ C	Hidetsugu Consumes All // Vessel of the All-Consuming	neo	221	BR	3	N
 C	Indatha Triome	iko	248	WBG	0	L
 C	Kenrith, the Returned King	mb2	13	WUBRG	5	C
 C	Knight of Grace	fdn	576	W	2	C
-C	Kroxa, Titan of Death's Hunger	pthb	221p	BR	2	C
+C	Kroxa, Titan of Death's Hunger	thb	221	BR	2	C
 C	Narcomoeba	mma	55	U	2	C
 C	Notion Thief	a25	211	UB	4	C
 C	Omnath, Locus of Creation	plst	ZNR-232	WURG	4	C
@@ -1208,7 +1208,7 @@ C	Bring to Light	2x2	188	UG	5	N
 C	Cacophony Scamp	one	124	R	1	C
 C	Chandra, Acolyte of Flame	m20	126	R	3	N
 C	Cut Down	dmu	89	B	1	N
-C	Emry, Lurker of the Loch	brc	81	U	3	C
+C	Emry, Lurker of the Loch	eld	43	U	3	C
 C	Glissa Sunslayer	one	202	BG	3	C
 C	Hidden Strings	dgm	12	U	2	N
 C	Jetmir's Garden	snc	250	WRG	0	L
@@ -1265,12 +1265,12 @@ C	Fiery Temper	soi	156	R	3	N
 C	Flowstone Infusion	dmu	124	R	1	N
 C	Gix's Command	bro	97	B	5	N
 C	Haunted Dead	emn	92	B	4	C
-C	Honest Rutstein	otj	370	BG	3	C
+C	Honest Rutstein	otj	207	BG	3	C
 C	Hopeful Initiate	inr	343	W	1	C
 C	Hushbringer	plst	ELD-18	W	2	C
 C	Ipnu Rivulet	j25	767	U	0	L
 C	Jace, Wielder of Mysteries	war	54★	U	4	N
-C	Kaervek, the Spiteful	pm21	106p	B	4	C
+C	Kaervek, the Spiteful	m21	106	B	4	C
 C	Kasmina, Enigma Sage	stx	196	UG	3	N
 C	Keruga, the Macrosage	mb2	84	UG	5	C
 C	Kid Loki	msh	63	U	1	C
@@ -1278,7 +1278,7 @@ C	Lazav, Wearer of Faces	mkm	216	UB	2	C
 C	Lindblum, Industrial Regency // Mage Siege	fin	285	R	0	L
 C	Morningtide's Light	ecl	27	W	4	N
 C	Night Nurse, Healer of Heroes	msh	26	W	2	C
-C	Niv-Mizzet Reborn	rvr	459	WUBRG	5	C
+C	Niv-Mizzet Reborn	war	208	WUBRG	5	C
 C	Niv-Mizzet, Supreme	mat	40	WUBRG	5	C
 C	Overlord of the Hauntwoods	dsk	194	G	5	C
 C	Peer into the Abyss	m21	117	B	7	N
@@ -1288,12 +1288,12 @@ C	Release to the Wind	rix	46	U	3	N
 C	Relic of Legends	msc	209		3	N
 C	Risen Reef	ecc	132	UG	3	C
 C	Rundvelt Hordemaster	plst	DMU-142	R	2	C
-C	Ruric Thar, the Unbowed	a25	216	RG	6	C
+C	Ruric Thar, the Unbowed	2x2	271	RG	6	C
 C	Savai Triome	iko	253	WBR	0	L
 C	Sea Gate Restoration // Sea Gate, Reborn	znr	76	U	7	N
-C	Sidisi, Regent of the Mire	ptdm	92p	B	2	C
+C	Sidisi, Regent of the Mire	tdm	92	B	2	C
 C	Skirk Prospector	dom	144	R	1	C
-C	Snow-Covered Plains	csp	151	W	0	L
+C	Snow-Covered Plains	khm	276	W	0	L
 C	Spark Double	msc	279	U	4	C
 C	Sunfall	frc	36	W	5	N
 C	Sylvan Caryatid	ths	180	G	2	C
@@ -1332,7 +1332,7 @@ C	Dark Petition	ori	90	B	5	N
 C	Declaration in Stone	soi	12	W	2	N
 C	Desert of the Glorified	hou	171	B	0	L
 C	Diamond Pick-Axe	plst	LCI-143	R	1	N
-C	Dragonlord Dromoka	dtk	217	WG	6	C
+C	Dragonlord Dromoka	2x2	202	WG	6	C
 C	Essence Flux	inr	64	U	1	N
 C	Expedition Map	m3c	292		1	N
 C	Fires of Invention	eld	125	R	4	N
@@ -1344,7 +1344,7 @@ C	Gleaming Geardrake	mkm	205	UR	2	C
 C	Goblin Instigator	plst	M19-142	R	2	C
 C	Goldhound	snc	108	R	1	C
 C	Grim Flayer	2x2	222	BG	2	C
-C	Heliod, Sun-Crowned	pthb	18p	W	3	C
+C	Heliod, Sun-Crowned	plst	THB-18	W	3	C
 C	Hissing Quagmire	ogw	171	BG	0	L
 C	Hooting Mandrills	ktk	137	G	6	C
 C	Horned Loch-Whale // Lagoon Breach	woe	53	U	6	C
@@ -1375,13 +1375,13 @@ C	Sire of Insanity	dgm	104	BR	6	C
 C	Skeletal Swarming	afr	232	BG	5	N
 C	Slip Out the Back	snc	62	U	1	N
 C	Spire of Industry	drc	172		0	L
-C	Sram, Senior Edificer	tsr	303	W	2	C
+C	Sram, Senior Edificer	afc	72	W	2	C
 C	Sublime Epiphany	tdc	167	U	6	N
 C	Taster of Wares	ecl	121	B	3	C
 C	Temple of Malady	m20	254	BG	0	L
-C	Thalia, Heretic Cathar	inr	351	W	3	C
+C	Thalia, Heretic Cathar	inr	44	W	3	C
 C	The Birth of Meletis	plst	THB-5	W	2	N
-C	The Blackstaff of Waterdeep	pafr	48p	U	1	N
+C	The Blackstaff of Waterdeep	afr	48	U	1	N
 C	Tranquil Frillback	mat	24	G	3	C
 C	Ugin, the Spirit Dragon	m21	1		8	N
 C	Urabrask's Forge	one	153	R	3	N
@@ -1389,7 +1389,7 @@ C	Vinereap Mentor	blb	238	BG	2	C
 C	Vision of Love	msh	158	R	2	N
 C	Voice of Resurgence	plst	2XM-227	WG	2	C
 C	Waste Not	m15	122	B	2	N
-C	Zur, Eternal Schemer	dmu	327	WUB	3	C
+C	Zur, Eternal Schemer	dmu	228	WUB	3	C
 C	Adanto Vanguard	xln	1	W	2	C
 C	Chrome Dome	tmt	172		2	C
 C	Consign to Memory	mh3	54	U	1	N
@@ -1416,7 +1416,7 @@ C	Vexing Bauble	mh3	212		1	N
 C	Preordain	m11	70	U	1	N
 C	Sink into Stupor // Soporific Springs	mh3	241	U	3	N
 C	Nihil Spellbomb	a25	226	B	1	N
-C	Ragavan, Nimble Pilferer	h2r	11	R	1	C
+C	Ragavan, Nimble Pilferer	mh2	138	R	1	C
 C	Fiery Islet	who	278	UR	0	L
 C	Misty Rainforest	zen	220		0	L
 C	Ephemerate	mh1	7	W	1	N
@@ -1432,7 +1432,7 @@ C	Orim's Chant	mh3	265	W	1	N
 C	Windswept Heath	ktk	248		0	L
 C	Monastery Swiftspear	plst	IMA-140	R	1	C
 C	Urza's Saga	mb2	114		0	L
-C	Lava Dart	mh1	134	R	1	N
+C	Lava Dart	plst	JUD-94	R	1	N
 C	Street Wraith	dmr	102	B	5	C
 C	Mutagenic Growth	plst	NPH-116	G	1	N
 C	Trinisphere	dst	154		3	N
@@ -1477,7 +1477,7 @@ C	Eldrazi Temple	m3c	339		0	L
 C	Dryad Arbor	fut	174	G	0	L
 C	Sanctifier en-Vec	mh2	27	W	2	C
 C	Ugin's Labyrinth	mh3	233		0	L
-C	Griselbrand	mm3	72	B	8	C
+C	Griselbrand	sld	160	B	8	C
 C	Scion of Draco	mh2	234		12	C
 C	Stern Scolding	ltr	71	U	1	N
 C	Territorial Kavu	mh2	216	RG	2	C
@@ -1518,7 +1518,7 @@ C	Wrenn's Resolve	plst	MOM-173	R	2	N
 C	Flare of Malice	mh3	95	B	4	N
 C	Thought-Knot Seer	ogw	9		4	C
 C	Badgermole Cub	tla	167	G	2	C
-C	Birds of Paradise	sum	187	G	1	C
+C	Birds of Paradise	10e	252	G	1	C
 C	Grist, the Hunger Tide	m3c	264	BG	3	N
 C	Leyline of Abundance	m20	179	G	4	N
 C	Shang-Chi, Master of Kung Fu	msh	187	G	2	C
@@ -1549,10 +1549,10 @@ C	Glaring Fleshraker	mh3	7		3	C
 C	Mind Stone	ddp	65		2	N
 C	Colossal Skyturtle	plst	NEO-216	UG	7	C
 C	Snow-Covered Island	csp	152	U	0	L
-C	The Filigree Sylex	pone	227p		2	N
+C	The Filigree Sylex	one	227		2	N
 C	Violent Outburst	arb	63	RG	3	N
 C	Archon of Cruelty	frc	47	B	8	C
-C	Sowing Mycospawn	slp	51	G	4	C
+C	Sowing Mycospawn	mh3	170	G	4	C
 C	All Is Dust	uma	1		7	N
 C	Birthing Ritual	mh3	146	G	2	N
 C	Force of Despair	mh1	92	B	3	N
@@ -1562,7 +1562,7 @@ C	Sanctum Prelate	cn2	23	W	3	C
 C	Boromir, Warden of the Tower	ltr	4	W	3	C
 C	Dauthi Voidwalker	plst	MH2-81	B	2	C
 C	Flare of Denial	mh3	62	U	3	N
-C	Ketramose, the New Dawn	pdft	209p	WB	3	C
+C	Ketramose, the New Dawn	dft	209	WB	3	C
 C	Neoform	war	206	UG	2	N
 C	Elesh Norn, Grand Cenobite	mm2	16	W	7	C
 C	Primeval Titan	mm2	156	G	6	C
@@ -1576,13 +1576,13 @@ C	Persist	ecc	83	B	2	N
 C	Wastes	plst	OGW-183		0	L
 C	Allosaurus Rider	dd1	2	G	7	C
 C	Collector Ouphe	mb2	66	G	2	C
-C	Ghalta, Stampede Tyrant	plci	185p	G	8	C
+C	Ghalta, Stampede Tyrant	lci	185	G	8	C
 C	Horizon Canopy	who	287	WG	0	L
 C	Planar Genesis	mh3	198	UG	2	N
 C	Snapcaster Mage	isd	78	U	2	C
-C	Ureni, the Song Unending	ptdm	233p	URG	8	C
+C	Ureni, the Song Unending	tdm	233	URG	8	C
 C	Xenagos, God of Revels	lcc	295	RG	5	C
-C	Yavimaya, Cradle of Growth	mh2	441		0	L
+C	Yavimaya, Cradle of Growth	m3c	409		0	L
 C	Bojuka Bog	c21	281	B	0	L
 C	Flame of Anor	ltr	203	UR	3	N
 C	Lórien Revealed	ltr	60	U	5	N
@@ -1601,7 +1601,7 @@ C	Tolaria West	plst	FUT-173	U	0	L
 C	Wrenn and Six	2x2	296	RG	2	N
 C	Hydroelectric Specimen // Hydroelectric Laboratory	mh3	240	U	3	C
 C	Vesuva	m3c	404		0	L
-C	Wrath of God	sum	46	W	4	N
+C	Wrath of God	trc	433	W	4	N
 C	Disrupting Shoal	uma	51	U	2	N
 C	Dress Down	plst	MH2-39	U	2	N
 C	Foundation Breaker	ecc	108	G	4	C
@@ -1611,11 +1611,11 @@ C	Warping Wail	m3c	162		2	N
 C	Whir of Invention	aer	49	U	3	N
 C	Carrion Feeder	scg	59	B	1	C
 C	Celestial Colonnade	who	260	WU	0	L
-C	Emrakul, the Aeons Torn	mm2	3		15	C
+C	Emrakul, the Aeons Torn	uma	4		15	C
 C	Faerie Macabre	shm	66	B	3	C
 C	Fallaji Archaeologist	bro	48	U	2	C
 C	Flusterstorm	mb2	163	U	1	N
-C	Gaddock Teeg	lrw	248	WG	2	C
+C	Gaddock Teeg	plst	UMA-199	WG	2	C
 C	Lotus Bloom	tsr	270		0	N
 C	Searing Blaze	plst	WWK-90	R	2	N
 C	Suppression Ray // Orderly Plaza	mh3	260	WU	5	N
@@ -1623,19 +1623,19 @@ C	Tameshi, Reality Architect	neo	82	WU	3	C
 C	Waterlogged Teachings // Inundated Archive	mh3	261	UB	4	N
 C	Barbarian Ring	mh3	299	R	0	L
 C	Curator of Mysteries	afc	81	U	4	C
-C	Dryad of the Ilysian Grove	pthb	169p	G	3	C
+C	Dryad of the Ilysian Grove	thb	169	G	3	C
 C	Lava Spike	uma	136	R	1	N
 C	Valakut, the Molten Pinnacle	zen	228	R	0	L
 C	Vengevine	2xm	185	G	4	C
 C	Beyeen Veil // Beyeen Coast	znr	46	U	2	N
 C	Burning Inquiry	m10	128	R	1	N
 C	Chord of Calling	rav	156	G	3	N
-C	Hurkyl's Recall	sum	60	U	2	N
+C	Hurkyl's Recall	plst	MM2-48	U	2	N
 C	Skewer the Critics	plst	RNA-115	R	3	N
 C	Smash to Smithereens	ori	163	R	2	N
 C	Snow-Covered Mountain	csp	154	R	0	L
 C	Assault Strobe	som	82	R	1	N
-C	Ice-Fang Coatl	mh1	203	UG	2	C
+C	Ice-Fang Coatl	mb2	83	UG	2	C
 C	March of Wretched Sorrow	neo	111	B	1	N
 C	Monstrous Rage	woe	142	R	1	N
 C	Nourishing Shoal	uma	175	G	2	N
@@ -1644,12 +1644,12 @@ C	Static Prison	mh3	44	W	1	N
 C	Stormscale Scion	tdm	123	R	6	C
 C	Young Wolf	plst	DKA-134	G	1	C
 C	City of Brass	tmc	62		0	L
-C	Damnation	mm3	63	B	4	N
+C	Damnation	plc	85	B	4	N
 C	Eidolon of the Great Revel	jou	94	R	2	C
 C	Fell the Profane // Fell Mire	mh3	244	B	4	N
 C	Hollow One	mb2	95		5	C
 C	Memnite	som	174		0	C
-C	Necrodominance	mh3	411	B	3	N
+C	Necrodominance	mh3	102	B	3	N
 C	Nishoba Brawler	dmu	174	G	2	C
 C	Roiling Vortex	znr	156	R	2	N
 C	Shifting Woodland	mh3	228	G	0	L
@@ -1666,12 +1666,12 @@ C	Galvanic Relay	mh2	406	R	3	N
 C	Gemstone Mine	tsb	119		0	L
 C	Goblin Guide	mb2	58	R	1	C
 C	Serum Powder	mb2	142		3	N
-C	Six	mh3	430	G	3	C
-C	Skysovereign, Consul Flagship	kld	234		5	N
+C	Six	plst	MH3-169	G	3	C
+C	Skysovereign, Consul Flagship	fdc	285		5	N
 C	Spymaster's Vault	mh3	230	B	0	L
 C	Thrun, the Last Troll	plst	MBS-92	G	4	C
 C	Yawgmoth, Thran Physician	tsr	336	B	4	C
-C	Azusa, Lost but Seeking	chk	201	G	3	C
+C	Azusa, Lost but Seeking	m21	173	G	3	C
 C	Basim Ibn Ishaq	acr	49	UB	2	C
 C	Chancellor of the Dross	nph	54	B	7	C
 C	Chomping Changeling	plst	ECL-172	G	3	C
@@ -1682,7 +1682,7 @@ C	Flooded Grove	m3c	342	UG	0	L
 C	Magus of the Moon	tsr	175	R	3	C
 C	Masked Vandal	khm	184	G	2	C
 C	Minamo, School at Water's Edge	chk	279	U	0	L
-C	Phyrexian Tower	plst	USG-322	B	0	L
+C	Phyrexian Tower	jmp	493	B	0	L
 C	Plunge into Darkness	5dn	57	B	2	N
 C	Portent of Calamity	blb	66	U	1	N
 C	Searing Blood	bng	111	R	2	N
@@ -1693,9 +1693,9 @@ C	Thud	m19	163	R	1	N
 C	Coiling Oracle	rvr	172	UG	2	C
 C	Ifnir Deadlands	ecc	153	B	0	L
 C	Inkmoth Nexus	mbs	145		0	L
-C	Iona, Shield of Emeria	zen	13	W	9	C
+C	Iona, Shield of Emeria	mb2	12	W	9	C
 C	Karn Liberated	uma	5		7	N
-C	Mana Tithe	tsr	26	W	1	N
+C	Mana Tithe	plc	25	W	1	N
 C	Mystic Forge	pip	236		4	N
 C	Natural State	ogw	136	G	1	N
 C	Prismatic Vista	mh1	244		0	L
@@ -1706,7 +1706,7 @@ C	Skyline Cascade	bfz	246	U	0	L
 C	Snow-Covered Swamp	csp	153	B	0	L
 C	Solarium Sentry	fra	148	WG	2	C
 C	Specter's Shriek	eld	106	B	1	N
-C	Strike It Rich	mh2	143	R	1	N
+C	Strike It Rich	plst	H2R-12	R	1	N
 C	Sylvan Safekeeper	mh3	287	G	1	C
 C	Talisman of Curiosity	drc	140	UG	2	N
 C	Aether Vial	mb2	216		1	N
@@ -1717,7 +1717,7 @@ C	Dead // Gone	plst	PLC-113	R	4	N
 C	Explosive Prodigy	ecl	136	R	2	C
 C	Extirpate	tsr	114	B	1	N
 C	Extract the Truth	snc	78	B	2	N
-C	Fblthp, the Lost	tsr	308	U	2	C
+C	Fblthp, the Lost	war	50	U	2	C
 C	Grinding Station	5dn	127		2	N
 C	Hedron Crab	zen	47	U	1	C
 C	Illness in the Ranks	gtc	69	B	1	N
@@ -1733,8 +1733,8 @@ C	Stoneforge Mystic	wwk	20	W	2	C
 C	Sundering Eruption // Volcanic Fissure	mh3	248	R	3	N
 C	Sundering Titan	2xm	292		8	C
 C	Talisman of Dominance	trc	505	UB	2	N
-C	The Ten Rings	msh	313		8	N
-C	Ulamog, the Defiler	mh3	389		10	C
+C	The Ten Rings	msh	251		8	N
+C	Ulamog, the Defiler	mh3	15		10	C
 C	Viscera Seer	m11	120	B	1	C
 C	Wasteland Strangler	bfz	102	B	3	C
 C	Acidic Slime	c20	165	G	5	C
@@ -1757,7 +1757,7 @@ C	Kozilek's Return	m3c	214	R	3	N
 C	Kozilek, Butcher of Truth	mm2	5		10	C
 C	Light Up the Stage	rna	107	R	3	N
 C	Logic Knot	mma	51	U	2	N
-C	Lord of Atlantis	sum	64	U	2	C
+C	Lord of Atlantis	6ed	79	U	2	C
 C	March of Reckless Joy	neo	154	R	1	N
 C	Master of the Pearl Trident	lcc	162	U	2	C
 C	Oblivion Stone	m3c	303		3	N
@@ -1793,7 +1793,7 @@ C	Conflagrate	uma	126	R	1	N
 C	Conjurer's Bauble	5dn	112		1	N
 C	Crucible of Worlds	10e	319		3	N
 C	Defense Grid	8ed	296		2	N
-C	Delney, Streetwise Lookout	pmkm	12p	W	3	C
+C	Delney, Streetwise Lookout	mkm	12	W	3	C
 C	Dewdrop Cure	blb	10	W	3	N
 C	Divining Duelist	fra	29	U	3	C
 C	Eladamri's Call	mh1	197	WG	2	N
@@ -1813,16 +1813,16 @@ C	It That Heralds the End	mh3	9		2	C
 C	Jace, the Perfected Mind	one	57	U	4	N
 C	Kaya's Guile	mh1	205	WB	3	N
 C	Kor Firewalker	plst	A25-21	W	2	C
-C	Lavinia, Azorius Renegade	rvr	370	WU	2	C
+C	Lavinia, Azorius Renegade	rna	189	WU	2	C
 C	Legion Leadership // Legion Stronghold	mh3	255	WR	2	N
 C	Life from the Loam	rav	172	G	2	N
 C	Marwyn, the Preserver	fra	263	G	2	C
 C	Mistcaller	m19	62	U	1	C
 C	Murderous Cut	ktk	81	B	5	N
 C	Murderous Rider // Swift End	drc	45	B	3	C
-C	Nissa, Resurgent Animist	pmat	22p	G	3	C
-C	Oswald Fiddlebender	pafr	28p	W	2	C
-C	Outland Liberator // Frenzied Trapbreaker	mid	303	G	2	C
+C	Nissa, Resurgent Animist	mat	22	G	3	C
+C	Oswald Fiddlebender	afr	28	W	2	C
+C	Outland Liberator // Frenzied Trapbreaker	mid	190	G	2	C
 C	Paradise Mantle	5dn	142		0	N
 C	Providence	emn	37	W	7	N
 C	Pyrite Spellbomb	mrd	232	R	1	N
@@ -1835,16 +1835,16 @@ C	Shatter Assumptions	mh1	106	B	3	N
 C	Shatterskull Smashing // Shatterskull, the Hammer Pass	znr	161	R	2	N
 C	Shelldock Isle	lrw	272	U	0	L
 C	Silvergill Adept	plst	RIX-53	U	2	C
-C	Snow-Covered Wastes	mh3	439		0	L
+C	Snow-Covered Wastes	mh3	229		0	L
 C	Splinter Twin	roe	165	R	4	N
 C	Starfield Vocalist	eoe	78	U	4	C
-C	Svyelun of Sea and Sky	mh2	393	U	3	C
+C	Svyelun of Sea and Sky	lcc	175	U	3	C
 C	Talisman of Creativity	trc	504	UR	2	N
 C	Tarfire	plst	DDT-55	R	1	N
 C	Through the Breach	uma	152	R	5	N
 C	Tireless Tracker	fic	316	G	3	C
 C	U.S.S. Voyager, Lone Wanderer	trk	222	G	4	N
-C	Urza, Lord High Artificer	dmr	296	U	4	C
+C	Urza, Lord High Artificer	dmr	71	U	4	C
 C	Visions of Beyond	m12	80	U	1	N
 C	Waterlogged Grove	who	331	UG	0	L
 C	Yggdrasil, Rebirth Engine	acr	78		3	N
@@ -1852,7 +1852,7 @@ C	End the Festivities	plst	VOW-155	R	1	N
 C	Forked Bolt	ddp	60	R	1	N
 C	Namor the Sub-Mariner	msh	69	U	3	C
 C	Sorin of House Markov // Sorin, Ravenous Neonate	mh3	245	WB	2	C
-C	Tourach, Dread Cantor	plst	MH2-402	B	2	C
+C	Tourach, Dread Cantor	plst	MH2-102	B	2	C
 C	Vindicate	trc	482	WB	3	N
 C	World Breaker	m3c	253	G	7	C
 C	Wurmcoil Engine	c14	283		6	C
@@ -1860,7 +1860,7 @@ C	Bump in the Night	ddk	57	BR	1	N
 C	All-Fates Stalker	eoe	3	W	4	C
 C	Condescend	5dn	27	U	1	N
 C	Whirlwind Denial	plst	THB-81	U	3	N
-C	The Endstone	peoe	240p		7	N
+C	The Endstone	eoe	240		7	N
 C	Battlefield Improvisation	acr	276	W	2	N
 C	Assimilation Aegis	otj	192	WU	3	N
 C	Thought Monitor	fdc	80	U	7	C
@@ -1903,7 +1903,7 @@ C	Heirloom Epic	blb	246		1	N
 C	Synthesizer Labship	eoe	81	U	1	N
 C	Nexus of Becoming	big	25		6	N
 C	Talisman of Unity	mrd	257	WG	2	N
-C	Wonder	cmd	71	U	4	C
+C	Wonder	plst	JUD-54	U	4	C
 C	Merfolk Secretkeeper // Venture Deeper	eld	53	U	1	C
 C	Felidar Guardian	aer	19	W	4	C
 C	Saheeli Rai	kld	186	UR	3	N
@@ -1916,7 +1916,7 @@ C	Codex Shredder	cmr	304		1	N
 C	Lantern of Insight	plst	5DN-135		1	N
 C	Pyxis of Pandemonium	ths	220		1	N
 C	Eye of Jace	fra	170		1	N
-C	Academy Ruins	tsp	269	U	0	L
+C	Academy Ruins	trc	512	U	0	L
 C	Void Mirror	mh2	242		2	N
 C	Crashing Footfalls	mb2	204	G	0	N
 C	Fire // Ice	plst	UMA-225	UR	4	N
@@ -1939,20 +1939,20 @@ C	Force of Will	ema	49	U	5	N
 C	Wasteland	mb2	115		0	L
 C	Brainstorm	plst	MKC-96	U	1	N
 C	Ponder	m10	68	U	1	N
-C	Karakas	ema	240	W	0	L
+C	Karakas	uma	244	W	0	L
 C	Lotus Petal	tmp	294		0	N
 C	Ancient Tomb	tmp	315		0	L
-C	Underground Sea	sum	290	UB	0	L
+C	Underground Sea	3ed	290	UB	0	L
 C	Daze	dd2	23	U	2	N
 C	Swords to Plowshares	cns	84	W	1	N
 C	Pyroblast	mb2	198	R	1	N
 C	Volcanic Island	3ed	291	UR	0	L
 C	Hydroblast	5ed	94	U	1	N
-C	Tundra	sum	289	WU	0	L
+C	Tundra	3ed	289	WU	0	L
 C	City of Traitors	exo	143		0	L
 C	Null Rod	wth	154		2	N
 C	Barrowgoyf	plst	M3C-102	B	3	C
-C	The One Ring	ltr	451		4	N
+C	The One Ring	ltr	246		4	N
 C	Dark Ritual	itp	19	B	1	N
 C	Show and Tell	mb2	171	U	3	N
 C	Massacre	plst	NEM-58	B	4	N
@@ -1972,19 +1972,19 @@ C	Planar Nexus	m3c	132		0	L
 C	Plateau	3ed	284	WR	0	L
 C	Chrome Mox	mrd	152		0	N
 C	Red Elemental Blast	4ed	218	R	1	N
-C	Badlands	sum	282	BR	0	L
+C	Badlands	3ed	282	BR	0	L
 C	Mox Diamond	sth	138		0	N
 C	Once Upon a Time	mb2	71	G	2	N
 C	The Tabernacle at Pendrell Vale	leg	307		0	L
 C	Mindbreak Trap	mb2	168	U	4	N
-C	Dark Depths	plst	CSP-145		0	L
+C	Dark Depths	m3c	334		0	L
 C	Tendrils of Agony	mb2	50	B	4	N
 C	Stifle	mb2	173	U	1	N
 C	Amped Raptor	mh3	114	R	2	C
 C	Malevolent Rumble	mh3	161	G	2	N
 C	Maze of Ith	ema	241		0	L
-C	Scrubland	sum	286	WB	0	L
-C	Exploration	cns	164	G	1	N
+C	Scrubland	3ed	286	WB	0	L
+C	Exploration	trc	461	G	1	N
 C	Grim Monolith	ulg	126		2	N
 C	Simian Spirit Guide	tsr	190	R	3	C
 C	Doomsday	msc	796	B	3	N
@@ -2002,7 +2002,7 @@ C	Seat of the Synod	ddf	74	U	0	L
 C	Manifold Key	plst	M20-230		1	N
 C	Sneak Attack	2xm	145	R	4	N
 C	Reality Smasher	ogw	7		5	C
-C	Acererak the Archlich	pafr	87p	B	3	C
+C	Acererak the Archlich	afr	87	B	3	C
 C	Aluren	tmp	213	G	4	N
 C	Goblin Welder	c14	177	R	1	C
 C	Sand Scout	otc	11	W	2	C
@@ -2026,7 +2026,7 @@ C	Mystic Sanctuary	eld	247	U	0	L
 C	Natural Order	mb2	210	G	4	N
 C	Voltaic Key	m11	219		1	N
 C	Burning Wish	cn2	152	R	2	N
-C	Delver of Secrets // Insectile Aberration	inr	60	U	1	C
+C	Delver of Secrets // Insectile Aberration	mid	47	U	1	C
 C	Lion Sash	neo	26	W	2	C
 C	Phyrexian Dragon Engine	bro	163	R	3	C
 C	Drop of Honey	arn	47	G	1	N
@@ -2072,7 +2072,7 @@ C	Rip Apart	soc	328	WR	2	N
 C	Anger	m3c	208	R	4	C
 C	Basalt Monolith	c13	237		3	N
 C	Bloodchief's Thirst	plst	ZNR-94	B	1	N
-C	Eladamri, Korvecdal	mh3	423	G	3	C
+C	Eladamri, Korvecdal	mh3	149	G	3	C
 C	Helm of Obedience	all	121		4	N
 C	Seasoned Dungeoneer	clb	660	W	4	C
 C	Wishclaw Talisman	fdn	617	B	2	N
@@ -2085,7 +2085,7 @@ C	Grindstone	tmp	290		1	N
 C	Koma, World-Eater	fdn	121	UG	7	C
 C	Misdirection	cns	102	U	5	N
 C	Nomads en-Kor	sth	9	W	1	C
-C	Progenitus	plst	CON-121	WUBRG	10	C
+C	Progenitus	fdn	244	WUBRG	10	C
 C	Pyrogoyf	m3c	111	R	4	C
 C	Scythecat Cub	j25	24	G	2	C
 C	Shenanigans	mh1	146	R	2	N
@@ -2155,13 +2155,13 @@ C	Bello, Bard of the Brambles	blc	1	RG	3	C
 C	Call Forth the Tempest	hoc	22	R	8	N
 C	Careful Study	plst	ODY-70	U	1	N
 C	Dread of Night	tmp	130	B	1	N
-C	Etali, Primal Conqueror // Etali, Primal Sickness	mom	298	RG	7	C
+C	Etali, Primal Conqueror // Etali, Primal Sickness	mom	137	RG	7	C
 C	Fireblast	plst	VIS-79	R	6	N
 C	Goblin Lackey	mb2	192	R	1	C
 C	Goblin Matron	plst	DMR-123	R	3	C
 C	Karn's Sylex	dmu	234		3	N
 C	Living Wish	a25	179	G	2	N
-C	Maelstrom Wanderer	ema	204	URG	8	C
+C	Maelstrom Wanderer	ecc	127	URG	8	C
 C	Mossfire Valley	m3c	357	RG	0	L
 C	Pernicious Deed	plst	A25-212	BG	3	N
 C	Retrofitter Foundry	drc	136		1	N
@@ -2218,14 +2218,14 @@ C	Goblin Trashmaster	m19	144	R	4	C
 C	Grove of the Burnwillows	fut	176	RG	0	L
 C	High Tide	dmr	54	U	1	N
 C	Impulse	gn3	30	U	2	N
-C	Lagrella, the Magpie	snc	314	WUG	3	C
+C	Lagrella, the Magpie	snc	196	WUG	3	C
 C	Leovold, Emissary of Trest	plst	CN2-77	UBG	3	C
 C	Merchant Scroll	mb2	167	U	2	N
 C	Monastery Mentor	mom	28	W	3	C
 C	Mother of Runes	plst	ULG-14	W	1	C
 C	Nimble Obstructionist	c20	121	U	3	C
 C	Phyrexian Metamorph	plst	NPH-42	U	4	C
-C	Porphyry Nodes	tsr	32	W	1	N
+C	Porphyry Nodes	plc	28	W	1	N
 C	Powder Keg	uds	136		2	N
 C	Punishing Fire	plst	DDG-66	R	2	N
 C	Renegade Rallier	aer	133	WG	3	C
@@ -2248,7 +2248,7 @@ C	Wipe Away	tsr	100	U	3	N
 C	Yoshimaru, Scrappy Stray	fra	269	G	2	C
 C	Flare of Fortitude	mh3	26	W	4	N
 C	Chimil, the Inner Sun	ecc	137		6	N
-C	Nadaar, Selfless Paladin	pafr	27p	W	3	C
+C	Nadaar, Selfless Paladin	afr	27	W	3	C
 C	Sulfuric Vortex	dmr	144	R	3	N
 C	Lethal Scheme	fic	277	B	4	N
 C	Changeling Outcast	plst	MH1-82	B	1	C
@@ -2273,7 +2273,7 @@ C	Meditate	tmp	76	U	3	N
 C	Filter Out	mat	7	U	3	N
 C	Grub, Storied Matriarch // Grub, Notorious Auntie	ecl	105	BR	3	C
 C	Mogg War Marshal	tsr	176	R	2	C
-C	Pashalik Mons	dmr	328	R	3	C
+C	Pashalik Mons	mh1	138	R	3	C
 C	Gempalm Incinerator	plst	DDT-39	R	3	C
 C	Bolg's Company	hob	149	BR	2	C
 C	Battle Cry Goblin	plst	AFR-132	R	2	C
@@ -2282,7 +2282,7 @@ C	Nether Void	leg	113	B	4	N
 C	Engineered Plague	7ed	133	B	3	N
 C	Gloom	5ed	165	B	3	N
 C	Perish	plst	TMP-147	B	3	N
-C	Sygg, River Cutthroat	shm	176	UB	2	C
+C	Sygg, River Cutthroat	plst	ZNC-103	UB	2	C
 C	Phantasmal Image	m12	72	U	2	C
 C	Chill	6ed	60	U	2	N
 C	Inspired Tinkering	plst	CLB-183	R	5	N
@@ -2311,7 +2311,7 @@ C	Strip Mine	rin	174		0	L
 C	Sol Ring	cmr	472		1	N
 C	Tolarian Academy	usg	330	U	0	L
 C	Demonic Tutor	3ed	105	B	2	N
-C	Lurrus of the Dream-Den	piko	226p	WB	3	C
+C	Lurrus of the Dream-Den	iko	226	WB	3	C
 C	Mana Vault	3ed	263		1	N
 C	Time Vault	2ed	275		2	N
 C	Mishra's Workshop	atq	81		0	L
@@ -2356,7 +2356,7 @@ C	Fastbond	3ed	194	G	1	N
 C	Basking Rootwalla	uma	156	G	1	C
 C	Muddle the Mixture	rav	60	U	2	N
 C	Mystical Tutor	6ed	83	U	1	N
-C	Squee, Goblin Nabob	mma	130	R	3	C
+C	Squee, Goblin Nabob	soc	254	R	3	C
 C	Tainted Pact	ody	164	B	2	N
 C	Darksteel Angel	frc	13		9	C
 C	Master of Death	mh2	205	UB	3	C
@@ -2383,7 +2383,7 @@ C	Worldly Tutor	6ed	269	G	1	N
 C	Maddening Hex	mb2	195	R	3	N
 C	Entomb	uma	94	B	1	N
 C	Death-Greeter's Champion	moc	30	R	3	C
-C	Gut, True Soul Zealot	clb	399	R	3	C
+C	Gut, True Soul Zealot	clb	180	R	3	C
 C	Energy Flux	itp	8	U	3	N
 C	Grim Lavamancer	jmp	331	R	1	C
 C	Tomik, Distinguished Advokist	war	34	W	2	C
@@ -2410,7 +2410,7 @@ C	Sadistic Sacrament	zen	110	B	3	N
 C	Severance Priest	tdm	222	WBG	3	C
 C	Bitter Ordeal	fut	80	B	3	N
 C	Chromatic Sphere	jmp	462		1	N
-C	Courser of Kruphix	tsr	359	G	3	C
+C	Courser of Kruphix	plst	A25-164	G	3	C
 C	Dreadhorde Arcanist	war	125	R	2	C
 C	Goblin Cratermaker	plst	GRN-103	R	2	C
 C	Jeweled Amulet	mbc	75		0	N
@@ -2433,9 +2433,9 @@ C	Pentad Prism	5dn	143		2	N
 C	Rebuild	mh1	66	U	3	N
 C	Spider-Woman, Stunning Savior	spm	152	WU	2	C
 C	Tainted Indulgence	snc	227	UB	2	N
-C	Titania, Protector of Argoth	c14	50	G	5	C
+C	Titania, Protector of Argoth	otc	210	G	5	C
 C	Triton Wavebreaker	mh3	74	U	1	C
-C	Wheel of Fortune	sum	185	R	3	N
+C	Wheel of Fortune	3ed	185	R	3	N
 C	Darksteel Monolith	cmm	743		8	N
 C	Displacer Kitten	mb2	27	U	4	C
 C	Ellie, Brick Master	sld	2197	R	2	C
@@ -2450,12 +2450,12 @@ C	Plagon, Lord of the Beach	plst	J25-37	WU	3	C
 C	Serum Visions	c21	129	U	1	N
 C	Soul-Scar Mage	akh	148	R	1	C
 C	Spatial Contortion	ogw	8		2	N
-C	Tasigur, the Golden Fang	frf	87	UBG	6	C
+C	Tasigur, the Golden Fang	tdc	197	UBG	6	C
 C	Turn the Earth	mid	205	G	1	N
 C	Undercity Informer	plst	GTC-82	B	3	C
 C	Ancient Den	c21	276	W	0	L
 C	Clown Car	plst	UNF-186		0	N
-C	Crystal Skull, Isu Spyglass	acr	158	U	4	N
+C	Crystal Skull, Isu Spyglass	acr	15	U	4	N
 C	Dance of the Dead	ice	118	B	2	N
 C	Eater of Days	plst	DST-120		4	C
 C	Gau, Feral Youth	fic	55	R	2	C
@@ -2487,7 +2487,7 @@ C	Iron Man, Titan of Innovation	mar	91	UR	5	C
 C	Laelia, the Blade Reforged	soc	246	R	3	C
 C	Lightning Greaves	c15	257		2	N
 C	Memory Jar	ulg	129		5	N
-C	Mind Twist	sum	117	B	1	N
+C	Mind Twist	mb2	184	B	1	N
 C	Mogg Mob	mh3	127	R	3	C
 C	Nest Invader	mm2	150	G	2	C
 C	Phyrexian Censor	mom	31	W	3	C
@@ -2565,7 +2565,7 @@ C	Winter Moon	mh3	213		2	N
 C	Wumpus Aberration	mh3	176	G	4	C
 C	Yoshimaru, Ever Faithful	nec	32	W	1	C
 C	Blightsteel Colossus	mbs	99		12	C
-C	Kataki, War's Wage	md1	24	W	2	C
+C	Kataki, War's Wage	mb2	148	W	2	C
 C	King T'Challa // Black Panther, Hope Enduring	msh	219	WU	3	C
 C	The Mightstone and Weakstone	bro	238		5	N
 C	Yawgmoth's Bargain	uds	75	B	6	N
@@ -2574,7 +2574,7 @@ C	Scheming Symmetry	m20	113	B	1	N
 C	Shadowblood Egg	ody	308	BR	1	N
 C	Traxos, Academy Guardian	fra	222	U	4	C
 C	Galactus, Devourer of Worlds	msc	8		10	C
-C	Embercleave	peld	120p	R	6	N
+C	Embercleave	eld	120	R	6	N
 C	Cryptic Command	trc	435	U	4	N
 C	Invert Polarity	mh3	190	UR	3	N
 C	Land Tax	plst	BBD-94	W	1	N
@@ -2601,7 +2601,7 @@ C	Weather the Storm	mh1	191	G	2	N
 C	Cast into the Fire	ltr	118	R	2	N
 C	Refurbished Familiar	mh3	105	B	4	C
 C	Dust to Dust	5ed	29	W	3	N
-C	Flaring Pain	wc03	we89sb	R	2	N
+C	Flaring Pain	plst	JUD-89	R	2	N
 C	Nyxborn Hydra	plst	MH3-164	G	1	C
 C	Grab the Prize	dsk	138	R	2	N
 C	Envelop	jud	39	U	1	N
@@ -2617,7 +2617,7 @@ C	Sagu Wildling // Roost Seek	tdm	157	G	5	C
 C	Winding Way	plst	MH1-193	G	2	N
 C	Mistvault Bridge	mh2	249	UB	0	L
 C	Lead the Stampede	iko	163	G	3	N
-C	Prismatic Strands	c19	69	W	3	N
+C	Prismatic Strands	plst	JUD-18	W	3	N
 C	Mesmeric Fiend	plst	TOR-69	B	2	C
 C	Kessig Flamebreather	plst	VOW-164	R	2	C
 C	Krark-Clan Shaman	mrd	98	R	1	C
@@ -2648,7 +2648,7 @@ C	Toxin Analysis	mkm	107	B	1	N
 C	Seething Landscape	mh3	225	UBR	0	L
 C	Cryptic Serpent	cmm	83	U	7	C
 C	Sleep of the Dead	thb	66	U	1	N
-C	Moment's Peace	wc03	dz251	G	2	N
+C	Moment's Peace	ody	251	G	2	N
 C	Lotleth Giant	cmm	171	B	7	C
 C	Goldmire Bridge	mh2	247	WB	0	L
 C	Mulldrifter	dd2	12	U	5	C
@@ -2840,7 +2840,7 @@ C	Bloodthrone Vampire	plst	ROE-98	B	2	C
 C	Crystal Grotto	dmu	246		0	L
 C	Ethereal Haze	chk	9	W	1	N
 C	Golem Foundry	eoc	138		3	N
-C	Lignify	ddd	16	G	2	N
+C	Lignify	sld	1847	G	2	N
 C	Mnemonic Wall	ths	55	U	5	C
 C	Mortician Beetle	mm3	78	B	1	C
 C	Myr Kinsmith	one	236		4	C
@@ -3111,7 +3111,7 @@ C	Everflowing Chalice	mm2	212		0	N
 C	Bring the Ending	one	44	U	2	N
 C	Scholar of Athreos	ths	28	WB	3	C
 C	Blanchwood Prowler	plst	BRO-172	G	2	C
-C	Coffin Purge	wc02	cr124sb	B	1	N
+C	Coffin Purge	ody	124	B	1	N
 C	Ray of Revelation	dka	17	WG	2	N
 C	Last Rites	ody	146	B	3	N
 C	Bellowing Crier	blb	42	U	2	C
@@ -3226,7 +3226,7 @@ C	Ravenous Baloth	c13	165	G	4	C
 C	Goblin Piledriver	plst	ORI-151	R	2	C
 C	Goblin Warchief	dom	130	R	3	C
 C	Siege-Gang Commander	plst	DMR-136	R	5	C
-C	Krosan Reclamation	wc03	dz122sb	G	2	N
+C	Krosan Reclamation	jud	122	G	2	N
 C	Secluded Steppe	onc	163	W	0	L
 C	Nantuko Vigilante	plst	LGN-132	G	4	C
 C	Frantic Search	cmm	96	U	3	N
@@ -3253,7 +3253,7 @@ C	Karmic Justice	c15	72	W	3	N
 C	Skycloud Expanse	who	306	WU	0	L
 C	Monk Realist	cmd	20	W	2	C
 C	Plaguebearer	exo	71	B	2	C
-C	Black Vise	sum	236		1	N
+C	Black Vise	mb2	139		1	N
 C	Winter Orb	4ed	358		2	N
 C	Compost	plst	UDS-102	G	2	N
 C	Decree of Silence	scg	32	U	8	N
@@ -3305,7 +3305,7 @@ C	Dominate	c15	92	U	3	N
 C	Glowrider	lgn	15	W	3	C
 C	Recurring Nightmare	exo	72	B	3	N
 C	Plague Spitter	j22	456	B	3	C
-C	The Rack	sum	278		1	N
+C	The Rack	mb2	141		1	N
 C	Yavimaya Granger	ulg	118	G	3	C
 C	Eladamri's Vineyard	tmp	223	G	1	N
 C	Bone Shredder	dde	5	B	3	C
@@ -3337,7 +3337,7 @@ C	Volcanic Spray	ody	226	R	2	N
 C	Auramancer	m14	6	W	3	C
 C	Bottomless Pit	sth	51	B	3	N
 C	Glory	dmr	7	W	5	C
-C	Savannah Lions	sum	39	W	1	C
+C	Savannah Lions	dmr	24	W	1	C
 C	Smokestack	mb2	232		4	N
 C	Sutured Ghoul	m12	112	B	7	C
 C	Tempting Wurm	plst	ONS-291	G	2	C
@@ -3392,16 +3392,16 @@ C	Daru Spiritualist	scg	5	W	2	C
 C	Ihsan's Shade	a25	94	B	6	C
 C	Mind Harness	mir	78	U	1	N
 C	Mishra's Helix	plst	USG-302		5	N
-C	Propaganda	otc	108	U	3	N
+C	Propaganda	fdc	72	U	3	N
 C	Quiet Speculation	ema	68	U	2	N
 C	Reckless Abandon	plst	UDS-94	R	1	N
-C	Rorix Bladewing	ema	145	R	6	C
+C	Rorix Bladewing	cmm	251	R	6	C
 C	Sapphire Medallion	c14	266		2	N
 C	Starlit Sanctum	clb	917	WB	0	L
 C	Tradewind Rider	plst	TMP-98	U	4	C
 C	Aquamoeba	dmr	38	U	2	C
 C	Arcane Laboratory	plst	7ED-60	U	3	N
-C	Bad Moon	ddd	48	B	2	N
+C	Bad Moon	fdc	87	B	2	N
 C	Cabal Pit	plst	ODY-315	B	0	L
 C	Cavern Harpy	plst	PLS-97	UB	2	C
 C	Contamination	mb2	178	B	3	N
@@ -3409,9 +3409,9 @@ C	Death Grasp	c13	183	WB	2	N
 C	Future Sight	ema	50	U	5	N
 C	Ghitu Encampment	ddn	33	R	0	L
 C	Gigapede	ons	264	G	5	C
-C	Kamahl, Fist of Krosa	dmr	344	G	6	C
+C	Kamahl, Fist of Krosa	dmr	166	G	6	C
 C	Lat-Nam's Legacy	all	30a	U	2	N
-C	Library of Leng	sum	261		1	N
+C	Library of Leng	4ed	333		1	N
 C	Opposition	dmr	62	U	4	N
 C	Raven Familiar	c13	55	U	3	C
 C	Recoup	ddk	63	R	2	N
@@ -3450,7 +3450,7 @@ C	Symbiotic Wurm	cmd	174	G	8	C
 C	Tainted Wood	m3c	383	BG	0	L
 C	Tithe	vis	23	W	1	N
 C	Absolute Grace	usg	1	W	2	N
-C	Braids, Cabal Minion	ema	82	B	4	C
+C	Braids, Cabal Minion	mh2	273	B	4	C
 C	Carnophage	exo	53	B	1	C
 C	Circle of Protection: Black	7ed	6	W	2	N
 C	Crippling Fatigue	phuk	30	B	3	N
@@ -3528,7 +3528,7 @@ C	Wing Shards	ima	38	W	3	N
 C	Wirewood Herald	psal	B43	G	2	C
 C	Words of War	plst	ONS-244	R	3	N
 C	About Face	plst	ULG-73	R	1	N
-C	Ankh of Mishra	sum	233		2	N
+C	Ankh of Mishra	6ed	273		2	N
 C	Ascendant Evincar	10e	127	B	6	C
 C	Avatar of Woe	cmd	73	B	8	C
 C	Barbed Sextant	5ed	351		1	N
@@ -3537,7 +3537,7 @@ C	Blackmail	9ed	115	B	1	N
 C	Bounty of the Hunt	cst	85	G	5	N
 C	Cartographer	ody	232	G	3	C
 C	Charcoal Diamond	cmr	303	B	2	N
-C	Chatter of the Squirrel	2xm	157	G	1	N
+C	Chatter of the Squirrel	plst	ODY-233	G	1	N
 C	Circle of Protection: Green	4ed	16	W	2	N
 C	Clear	usg	7	W	2	N
 C	Coercion	vis	54	B	3	N
@@ -3587,7 +3587,7 @@ C	Pine Barrens	tmp	321	BG	0	L
 C	Rampant Growth	10e	288	G	2	N
 C	Reality Ripple	mir	87	U	2	N
 C	Reverent Mantra	plst	MMQ-44	W	4	N
-C	Reya Dawnbringer	plst	INV-33	W	9	C
+C	Reya Dawnbringer	fdc	42	W	9	C
 C	Rogue Elephant	wth	139	G	1	C
 C	Sadistic Hypnotist	ddj	62	B	5	C
 C	Seismic Assault	8ed	219	R	3	N
@@ -3747,7 +3747,7 @@ C	Kellogg, Dangerous Mind	pip	106	BR	3	C
 C	Restoration Angel	blc	150	W	4	C
 C	Weather Maker	tmt	182		3	N
 C	Wild Slash	q06	8	R	1	N
-C	Arbaaz Mir	acr	138	WR	2	C
+C	Arbaaz Mir	acr	46	WR	2	C
 C	Hall of Heliod's Generosity	woc	162	W	0	L
 C	Terra, Magical Adept // Esper Terra	fin	245	WUBRG	3	C
 C	Zurgo Bellstriker	dtk	169	R	1	C
@@ -3767,8 +3767,8 @@ C	Treachery	uds	50	U	5	N
 C	Tyvar's Stand	plst	ONE-190	G	1	N
 C	Unexpectedly Absent	cma	27	W	2	N
 C	Dead of Winter	mh1	85	B	3	N
-C	Ertai Resurrected	sds	20	UB	4	C
-C	Flickering Ward	mb2	11	W	1	N
+C	Ertai Resurrected	dmu	199	UB	4	C
+C	Flickering Ward	soc	109	W	1	N
 C	Jet Medallion	c14	243		2	N
 C	Kraum, Ludevic's Opus	fca	56	UR	5	C
 C	Lord of Change	40k	24	U	7	C
@@ -3793,7 +3793,7 @@ C	Brilliant Wings	fic	454	W	2	N
 C	Chained to the Rocks	ths	4	W	1	N
 C	Curse of Silence	mid	15	W	1	N
 C	Gift of Granite	fut	7	W	1	N
-C	Gryff's Boon	soi	20	W	1	N
+C	Gryff's Boon	inr	25	W	1	N
 C	Kor Spiritdancer	soc	152	W	2	C
 C	Lashknife	nem	9	W	2	N
 C	Lay Down Arms	bro	11	W	1	N
@@ -3801,7 +3801,7 @@ C	Necrotic Hex	fdc	118	B	7	N
 C	Ramunap Ruins	plst	HOU-181	R	0	L
 C	Ranger's Guile	m21	199	G	1	N
 C	Riptide Laboratory	mh2	303	U	0	L
-C	Spirit Mantle	plst	M12-35	W	2	N
+C	Spirit Mantle	soc	175	W	2	N
 C	Sunken Hollow	c19	278	UB	0	L
 C	Synth Eradicator	pip	67	R	3	C
 C	Adventuring Gear	fdn	249		1	N
@@ -3823,7 +3823,7 @@ C	Not Dead After All	woe	101	B	1	N
 C	Shadow in the Warp	40k	140	RG	3	N
 C	Solid Footing	iko	31	W	1	N
 C	Suspend	mh2	68	U	1	N
-C	The Grey Havens	ltr	443		0	L
+C	The Grey Havens	ltr	255		0	L
 C	Bant Panorama	ala	221		0	L
 C	Dina's Guidance	sos	184	BG	3	N
 C	Expropriate	plst	CN2-30	U	9	N
@@ -3869,18 +3869,18 @@ C	Contemplation	sth	4	W	3	N
 C	Cult Conscript	dmu	88	B	1	C
 C	Dihada, Binder of Wills	dmc	1	WBR	4	N
 C	Domri, Anarch of Bolas	war	191	RG	3	N
-C	Emrakul, the World Anew	mh3	384		12	C
+C	Emrakul, the World Anew	mh3	6		12	C
 C	Gravecrawler	ddq	59	B	1	C
 C	Guardian Augmenter	soc	271	G	3	C
 C	Jund Panorama	ala	225		0	L
 C	Prism Ring	ori	235		1	N
-C	Questing Beast	slc	17	G	4	C
+C	Questing Beast	plst	ELD-171	G	4	C
 C	Reflector Mage	ogw	157	WU	3	C
 C	Resentful Revelation	fin	114	B	2	N
 C	Rune-Scarred Demon	fdn	184	B	7	C
 C	Savage Summoning	m14	194	G	1	N
 C	Sentinel's Mark	rna	20	W	2	N
-C	The Sibsig Ceremony	tdm	340	B	3	N
+C	The Sibsig Ceremony	tdm	91	B	3	N
 C	Twilight Mire	eoc	189	BG	0	L
 C	Unburial Rites	isd	122	WB	5	N
 C	Unsubstantiate	plst	EMN-79	U	2	N
@@ -3888,16 +3888,16 @@ C	Withering Boon	mir	152	B	2	N
 C	Woodfall Primus	ncc	322	G	8	C
 C	Worldgorger Dragon	ema	154	R	6	C
 C	Ash, Party Crasher	woe	201	WR	2	C
-C	Bontu's Monument	akh	225		3	N
+C	Bontu's Monument	drc	124		3	N
 C	Burnt Offering	ice	116	BR	1	N
 C	Condemn	rvr	14	W	1	N
-C	Dennick, Pious Apprentice // Dennick, Pious Apparition	mid	317	WU	2	C
+C	Dennick, Pious Apprentice // Dennick, Pious Apparition	mid	217	WU	2	C
 C	Dimir Machinations	rav	84	B	3	N
 C	Fire-Lit Thicket	fic	392	RG	0	L
 C	Force of Rage	mh1	124	R	3	N
 C	Geosurge	nph	85	R	4	N
 C	Nimbus Maze	fut	178	WU	0	L
-C	Satya, Aetherflux Genius	m3c	15	WUR	4	C
+C	Satya, Aetherflux Genius	m3c	3	WUR	4	C
 C	Search for Tomorrow	cmr	436	G	3	N
 C	Seedcradle Witch	shm	241	WG	1	C
 C	Traverse the Ulvenwald	soi	234	G	1	N
@@ -3924,14 +3924,14 @@ C	Hei Bai, Forest Guardian	tle	139	WUBRG	4	C
 C	Honden of Seeing Winds	plst	CHK-69	U	5	N
 C	Ivora, Insatiable Heir	j25	50	R	2	C
 C	Magister of Worth	cns	48	WB	6	C
-C	Massacre Girl	rvr	328	B	5	C
+C	Massacre Girl	war	99	B	5	C
 C	Melira, the Living Cure	one	209	WG	2	C
 C	Noble's Purse	clb	331		2	N
 C	Not of This World	roe	8		7	N
 C	Out of Time	who	209	W	3	N
 C	Overgrown Farmland	fra	185	WG	0	L
 C	Parting Gust	blb	24	W	2	N
-C	Sai, Master Thopterist	brc	93	U	3	C
+C	Sai, Master Thopterist	nec	97	U	3	C
 C	Sanctum of All	m21	225	WUBRG	5	N
 C	Saving Grace	hou	21	W	2	N
 C	Steely Resolve	ons	286	G	2	N
@@ -3941,7 +3941,7 @@ C	Waterbending Scroll	tla	81	U	2	N
 C	Worn Powerstone	mh3	298		3	N
 C	Anje's Ravager	c19	22	R	3	C
 C	Apex Altisaur	c19	31	G	9	C
-C	Asmoranomardicadaistinaculdacar	mh2	417	BR	0	C
+C	Asmoranomardicadaistinaculdacar	plst	MH2-186	BR	0	C
 C	Bone Saw	con	135		0	N
 C	Circling Vultures	wth	64	B	1	C
 C	Cloudshift	avr	12	W	1	N
@@ -3970,7 +3970,7 @@ C	Stonewood Invocation	tsp	223	G	4	N
 C	Talisman of Impulse	m3c	311	RG	2	N
 C	Armaggon, Future Shark	tmt	58	B	8	C
 C	Arwen, Mortal Queen	ltr	193	WG	3	C
-C	Baird, Argivian Recruiter	dmu	294	WR	2	C
+C	Baird, Argivian Recruiter	dmu	195	WR	2	C
 C	Buried Ruin	pip	254		0	L
 C	Check for Traps	afr	92	B	2	N
 C	Cho-Manno's Blessing	mmq	12	W	2	N
@@ -3998,7 +3998,7 @@ C	Twiddle	4ed	109	U	1	N
 C	Urborg	leg	310	B	0	L
 C	Wargate	plst	ARB-129	WUG	3	N
 C	Wheel of Sun and Moon	shm	243	WG	2	N
-C	Witness Protection	plst	SNC-66	U	1	N
+C	Witness Protection	fdn	168	U	1	N
 C	Yavimaya Hollow	uds	143	G	0	L
 C	Zhalfirin Void	plst	DOM-249		0	L
 C	Astral Cornucopia	trc	486		0	N
@@ -4034,10 +4034,10 @@ C	Robber of the Rich	eld	138	R	2	C
 C	Scale of Chiss-Goria	mrd	236		3	N
 C	Sceptre of Eternal Glory	40k	166		4	N
 C	Scorched Geyser	trc	554	UR	0	L
-C	Shared Animosity	lcc	231	R	3	N
+C	Shared Animosity	trc	454	R	3	N
 C	Shelinda, Yevon Acolyte	fic	94	WG	2	C
 C	Stitch Together	fic	286	B	2	N
-C	Tajic, Legion's Edge	rvr	385	WR	3	C
+C	Tajic, Legion's Edge	grn	204	WR	3	C
 C	Talisman of Hierarchy	trc	506	WB	2	N
 C	Talisman of Indulgence	trc	507	BR	2	N
 C	The Reaper, King No More	ecc	4	BRG	6	C
@@ -4046,8 +4046,8 @@ C	Triclopean Sight	lrw	45	W	2	N
 C	Urborg Scavengers	mat	15	B	3	C
 C	Vexing Devil	inr	178	R	1	C
 C	Warren Soultrader	mh3	110	B	3	C
-C	Westvale Abbey // Ormendahl, Profane Prince	inr	474	B	0	L
-C	Winota, Joiner of Forces	fca	19	WR	4	C
+C	Westvale Abbey // Ormendahl, Profane Prince	soi	281	B	0	L
+C	Winota, Joiner of Forces	iko	216	WR	4	C
 C	Accorder's Shield	m14	204		0	N
 C	Ambrosia Whiteheart	fin	6	W	2	C
 C	Augur of Autumn	trc	458	G	3	C
@@ -4089,7 +4089,7 @@ C	Kazandu Mammoth // Kazandu Valley	znr	189	G	3	C
 C	Kefka, Court Mage // Kefka, Ruler of Ruin	fin	231	UBR	5	C
 C	Kutzil, Malamet Exemplar	plst	LCI-232	WG	3	C
 C	Lightstall Inquisitor	eoe	24	W	1	C
-C	Malcolm, the Eyes	potj	219p	UR	2	C
+C	Malcolm, the Eyes	otj	219	UR	2	C
 C	Mandibular Kite	mh3	34	W	1	N
 C	Marath, Will of the Wild	c13	198	WRG	3	C
 C	Micromancer	fdn	158	U	4	C
@@ -4136,7 +4136,7 @@ C	Charming Scoundrel	woe	124	R	2	C
 C	Darksteel Mutation	plst	CMA-9	W	2	N
 C	Demonic Bargain	vow	103	B	3	N
 C	Disallow	trc	436	U	3	N
-C	Elas il-Kor, Sadistic Pilgrim	dmu	297	WB	2	C
+C	Elas il-Kor, Sadistic Pilgrim	dmu	198	WB	2	C
 C	Fateful Absence	fdc	30	W	2	N
 C	Forge Anew	ltr	17	W	3	N
 C	Frodo, Determined Hero	ltr	289	W	2	C
@@ -4157,10 +4157,10 @@ C	Mikey & Leo, Chaos & Order	tmt	158	WG	2	C
 C	Misery's Shadow	bro	107	B	2	C
 C	Momo, Playful Pet	tla	30	W	1	C
 C	Moon-Blessed Cleric	plst	AFR-26	W	3	C
-C	Mox Jasper	ptdm	246p		0	N
+C	Mox Jasper	tdm	246		0	N
 C	Mutilate	fdc	117	B	4	N
 C	Ninja Teen	tmt	67	B	3	N
-C	Niv-Mizzet, Parun	rvr	376	UR	6	C
+C	Niv-Mizzet, Parun	grn	192	UR	6	C
 C	Norin, Swift Survivalist	dsk	145	R	1	C
 C	Oracle of Mul Daya	eoc	102	G	4	C
 C	Professor Hojo	fic	69	G	2	C
@@ -4174,24 +4174,24 @@ C	Spidersilk Net	zen	206		0	N
 C	Star Athlete	dsc	29	R	3	C
 C	Susurian Voidborn	eoe	118	B	3	C
 C	Tana, the Bloodsower	pf26	15	RG	4	C
-C	The Gitrog Monster	plst	SOI-245	BG	5	C
+C	The Gitrog Monster	eoc	117	BG	5	C
 C	The Royal Scions	eld	199	UR	3	N
 C	Think Twice	inr	92	U	2	N
-C	Thrun, Breaker of Silence	pone	186p	G	5	C
+C	Thrun, Breaker of Silence	one	186	G	5	C
 C	Volatile Fault	lci	286		0	L
 C	Withdraw	pcy	54	U	2	N
 C	World Shaper	otc	214	G	4	C
 C	Zulaport Cutthroat	plst	GNT-36	B	2	C
 C	Éowyn, Fearless Knight	ltr	201	WR	4	C
-C	Abdel Adrian, Gorion's Ward	clb	375	W	5	C
+C	Abdel Adrian, Gorion's Ward	clb	2	W	5	C
 C	Ajani's Welcome	plst	M19-6	W	1	N
-C	Alesha, Who Laughs at Fate	pfdn	115p	BR	3	C
+C	Alesha, Who Laughs at Fate	fdn	115	BR	3	C
 C	Ardent Plea	arb	1	WU	3	N
 C	Ashling, the Limitless	ecc	1	WUBRG	3	C
 C	Auriok Champion	5dn	3	W	2	C
 C	Aurora Awakener	ecl	165	G	7	C
 C	Axgard Cavalry	khm	121	R	2	C
-C	Bartolomé del Presidio	lci	301	WB	2	C
+C	Bartolomé del Presidio	lci	224	WB	2	C
 C	Basking Broodscale	plst	MH3-145	G	2	C
 C	Blade of the Bloodchief	plst	C17-204		1	N
 C	Blink of an Eye	dom	46	U	2	N
@@ -4227,7 +4227,7 @@ C	Earthshaker Khenra	hou	90	R	2	C
 C	Elminster	clb	274	WU	5	N
 C	Emerald Medallion	c14	237		2	N
 C	Emeritus of Woe // Demonic Tutor	sos	80	B	4	C
-C	Enduring Courage	pdsk	133p	R	4	C
+C	Enduring Courage	dsk	133	R	4	C
 C	Enslaved Dwarf	tor	96	R	1	C
 C	Erebos's Intervention	thb	94	B	1	N
 C	Evolution Witness	mh3	151	G	3	C
@@ -4267,13 +4267,13 @@ C	Kroxa and Kunoros	mom	245	WBR	6	C
 C	Leonardo, the Balance	tmc	1	WUBRG	4	C
 C	Liberated Dwarf	jud	95	R	1	C
 C	Lizard, Connors's Curse	spm	106	G	4	C
-C	Magda, Brazen Outlaw	pkhm	142p	R	2	C
+C	Magda, Brazen Outlaw	khm	142	R	2	C
 C	Magmatic Channeler	j22	571	R	2	C
 C	Metamorphosis	chr	66	G	1	N
 C	Michelangelo, the Heart	tmc	5	G	2	C
 C	Minsc, Beloved Ranger	plst	AFR-227	WRG	3	C
 C	Mizzix's Mastery	rvr	118	R	4	N
-C	Muerra, Trash Tactician	pblb	227p	RG	3	C
+C	Muerra, Trash Tactician	blb	227	RG	3	C
 C	Nature's Chosen	all	97	G	1	N
 C	Nexus of Fate	plst	M19-306	U	7	N
 C	Nuclear Fallout	pip	47	B	2	N
@@ -4285,7 +4285,7 @@ C	Prosperous Innkeeper	plst	AFR-200	G	2	C
 C	Radiant Summit	trc	549	WR	0	L
 C	Rally the Ancestors	frf	22	W	2	N
 C	Reinforced Ronin	neo	158	R	1	C
-C	Rem Karolus, Stalwart Slayer	mid	322	WR	3	C
+C	Rem Karolus, Stalwart Slayer	mid	235	WR	3	C
 C	Reset	mb2	170	U	2	N
 C	Restless Ridgeline	lci	283	RG	0	L
 C	Return to the Ranks	m15	29	W	2	N
@@ -4314,7 +4314,7 @@ C	Tainted Isle	pc2	128	UB	0	L
 C	Terra, Herald of Hope	fic	4	WBR	3	C
 C	The Abyss	leg	120	B	4	N
 C	The First Sliver	mh1	200	WUBRG	5	C
-C	The Reality Chip	pneo	74p	U	2	C
+C	The Reality Chip	neo	74	U	2	C
 C	The Wasp, Winsome Avenger	msc	39	U	2	C
 C	Thrasios, Triton Hero	fca	58	UG	2	C
 C	Throne of Eldraine	plst	WOC-28		5	N
@@ -4328,7 +4328,7 @@ C	Voltage Surge	neo	171	R	1	N
 C	Vraan, Executioner Thane	one	114	B	2	C
 C	Wall of Omens	plst	EMA-34	W	2	C
 C	Whoosh!	spm	48	U	2	N
-C	Wilson, Refined Grizzly	clb	411	G	2	C
+C	Wilson, Refined Grizzly	clb	261	G	2	C
 C	Witch's Clinic	fdc	318		0	L
 C	Wolfwillow Haven	thb	205	G	2	N
 C	Zo-Zu the Punisher	chk	200	R	3	C
@@ -4341,7 +4341,7 @@ C	Arc Trail	som	81	R	2	N
 C	Archfiend's Vessel	j25	398	B	1	C
 C	Archway of Innovation	mh3	214	U	0	L
 C	Ashaya, Soul of the Wild	plst	DSC-170	G	5	C
-C	Ayara, Widow of the Realm // Ayara, Furnace Queen	mom	296	BR	3	C
+C	Ayara, Widow of the Realm // Ayara, Furnace Queen	mom	90	BR	3	C
 C	Bag of Holding	clb	299		1	N
 C	Baleful Mastery	stx	64	B	4	N
 C	Bastion of Remembrance	cmm	138	B	3	N
@@ -4365,7 +4365,7 @@ C	Caustic Bronco	otj	82	B	2	C
 C	Chaos Warp	c19	136	R	3	N
 C	City of Death	who	99	G	3	N
 C	Clever Concealment	msc	125	W	4	N
-C	Coldsteel Heart	cm2	181		2	N
+C	Coldsteel Heart	2x2	301		2	N
 C	Commit // Memory	akh	211	U	10	N
 C	Confounding Riddle	lci	50	U	3	N
 C	Crabomination	mh3	85	B	6	C
@@ -4387,18 +4387,18 @@ C	Dropkick Bomber	j25	13	R	3	C
 C	Duty Beyond Death	tdm	10	W	2	N
 C	Eidolon of Blossoms	jou	122	G	4	C
 C	Eldritch Immunity	m3c	33		1	N
-C	Electro, Assaulting Battery	spm	260	R	3	C
+C	Electro, Assaulting Battery	spm	76	R	3	C
 C	Elemental Teachings	tla	178	G	5	N
 C	Eliminate	m21	97	B	2	N
 C	Emmara, Soul of the Accord	plst	GRN-168	WG	2	C
-C	Enduring Vitality	pdsk	176p	G	3	C
+C	Enduring Vitality	dsk	176	G	3	C
 C	Esior, Wardwing Familiar	plst	CMR-67	U	2	C
 C	Esper Charm	c18	179	WUB	3	N
 C	Etherium Sculptor	ala	42	U	2	C
 C	Exploration Broodship	eoc	14	G	1	N
 C	Ezio Auditore da Firenze	acr	25	WUBRG	2	C
 C	Fade from Memory	ons	144	B	1	N
-C	Fang of Shigeki	neo	347	G	1	C
+C	Fang of Shigeki	neo	183	G	1	C
 C	Flame Javelin	plst	DD2-53	R	6	N
 C	Fleshtaker	mid	222	WB	2	C
 C	Fractured Identity	plst	C17-37	WU	5	N
@@ -4411,7 +4411,7 @@ C	Generous Pup	j25	4	W	2	C
 C	Gerrard's Hourglass Pendant	dmc	17		1	N
 C	Ghalta, Primal Hunger	rix	130	G	12	C
 C	Gift of the Viper	plst	MH3-156	G	1	N
-C	Gix, Yawgmoth Praetor	pbro	95p	B	3	C
+C	Gix, Yawgmoth Praetor	tdc	181	B	3	C
 C	Glare of Subdual	ema	202	WG	4	N
 C	Glass Casket	eld	15	W	2	N
 C	Glasswing Grace // Age-Graced Chapel	mh3	254	WB	5	N
@@ -4427,8 +4427,8 @@ C	Grim Reaper's Sprint	pip	58	R	5	N
 C	Grisly Salvage	plst	GK1-64	BG	2	N
 C	Grow Extra Arms	spm	101	G	2	N
 C	HELIOS One	pip	149		0	L
-C	Hajar, Loyal Bodyguard	sld	2781	RG	2	C
-C	Hardlight Containment	peoe	20p	W	1	N
+C	Hajar, Loyal Bodyguard	bro	211	RG	2	C
+C	Hardlight Containment	eoe	20	W	1	N
 C	Heartless Act	plst	IKO-91	B	2	N
 C	Hellspark Elemental	con	65	R	2	C
 C	Hero's Blade	dmc	186		2	N
@@ -4443,7 +4443,7 @@ C	Jukai Naturalist	neo	225	WG	2	C
 C	K-9, Mark I	who	47	U	1	C
 C	Kambal, Consul of Allocation	kld	183	WB	3	C
 C	Karlov of the Ghost Council	rvr	369	WB	2	C
-C	Keen Sense	tsr	213	G	1	N
+C	Keen Sense	plc	152	G	1	N
 C	Kessig Wolf Run	mkc	269	RG	0	L
 C	Kirol, Attentive First-Year	ecl	231	WR	3	C
 C	Kishla Village	tdm	259	G	0	L
@@ -4460,10 +4460,10 @@ C	Lost to Legend	ltr	22	W	2	N
 C	Ludevic, Necro-Alchemist	cmr	525	UR	3	C
 C	Lumen-Class Frigate	eoe	25	W	2	N
 C	Luminarch Aspirant	znr	24	W	2	C
-C	Mana Bloom	rtr	130	G	1	N
+C	Mana Bloom	soc	275	G	1	N
 C	Mana Sculpt	sos	57	U	3	N
-C	Marchesa, Dealer of Death	potj	220p	UBR	3	C
-C	Marvin, Murderous Mimic	pdsk	253p		2	C
+C	Marchesa, Dealer of Death	otj	220	UBR	3	C
+C	Marvin, Murderous Mimic	dsk	253		2	C
 C	Meekstone	mb2	227		1	N
 C	Meticulous Excavation	bro	16	W	1	N
 C	Mission Briefing	grn	44	U	2	N
@@ -4487,7 +4487,7 @@ C	Purify the Grave	isd	27	W	1	N
 C	Rabbit Battery	plst	NEO-157	R	1	C
 C	Rain-Slicked Copse	tmc	71	UG	0	L
 C	Rapid Hybridization	plst	CLU-93	U	1	N
-C	Reckless Stormseeker // Storm-Charged Slasher	mid	294	R	3	C
+C	Reckless Stormseeker // Storm-Charged Slasher	mid	157	R	3	C
 C	Red XIII, Proud Warrior	fic	91	RG	3	C
 C	Reliquary Tower	cmr	488		0	L
 C	Reshape	dst	31	U	2	N
@@ -4499,7 +4499,7 @@ C	Rivendell	ltr	259	U	0	L
 C	Rocco, Cabaretti Caterer	snc	218	WRG	3	C
 C	Rolling Earthquake	2xm	142	R	1	N
 C	Rot-Curse Rakshasa	tdm	87	B	2	C
-C	Roxanne, Starfall Savant	potj	228p	RG	5	C
+C	Roxanne, Starfall Savant	otj	228	RG	5	C
 C	Sanctum Weaver	mh2	171	G	2	C
 C	Seedship Broodtender	eoe	227	BG	2	C
 C	Selesnya Sanctuary	pc2	125	WG	0	L
@@ -4519,34 +4519,34 @@ C	Strangle	snc	125	R	1	N
 C	Stump Stomp // Burnwillow Clearing	mh3	259	RG	2	N
 C	Sudden Shock	tsp	179	R	2	N
 C	Summon: Kujata	fic	61	R	6	C
-C	Syr Ginger, the Meal Ender	pwoe	252p		2	C
-C	Syr Vondam, Sunstar Exemplar	peoe	231p	WB	2	C
+C	Syr Ginger, the Meal Ender	woe	252		2	C
+C	Syr Vondam, Sunstar Exemplar	eoe	231	WB	2	C
 C	Sythis, Harvest's Hand	mh2	214	WG	2	C
 C	Taurean Mauler	fdn	633	R	3	C
 C	Teferi's Protection	plst	C17-8	W	3	N
 C	Teferi, Temporal Archmage	c14	19	U	6	N
 C	Temporal Fissure	dds	12	U	5	N
 C	The Chain Veil	m15	215		4	N
-C	The Dawning Archaic	psos	1p		10	C
+C	The Dawning Archaic	sos	1		10	C
 C	The Great Mound	msc	120		0	L
 C	The Ozolith	iko	237		1	N
-C	The Swarmweaver	dsk	363	BG	4	C
+C	The Swarmweaver	dsk	236	BG	4	C
 C	The Warring Triad	fic	99		3	C
 C	Thirst for Discovery	vow	85	U	3	N
 C	Thirst for Identity	ecl	79	U	3	N
 C	Thousand-Year Elixir	lrw	263		3	N
-C	Three Tree City	pblb	260p		0	L
+C	Three Tree City	blb	260		0	L
 C	Time of Need	chk	247	G	2	N
 C	Tower Winder	otc	34	G	2	C
 C	Traveling Minister	plst	VOW-39	W	1	C
 C	Tymna the Weaver	fca	18	WB	3	C
 C	Ulcerate	j22	481	B	1	N
 C	Valakut Exploration	znr	175	R	3	N
-C	Venser, Shaper Savant	fut	46	U	4	C
+C	Venser, Shaper Savant	j25	66	U	4	C
 C	Victimize	cmm	195	B	3	N
 C	Virtue of Loyalty // Ardenvale Fealty	woe	38	W	5	N
-C	Vito, Thorn of the Dusk Rose	pm21	127p	B	3	C
-C	Vohar, Vodalian Desecrator	dmu	325	UB	2	C
+C	Vito, Thorn of the Dusk Rose	m21	127	B	3	C
+C	Vohar, Vodalian Desecrator	dmu	226	UB	2	C
 C	Weeping Angel	who	168	UB	3	C
 C	Wily Goblin	xln	174	R	2	C
 C	Winter, Cynical Opportunist	dsc	7	BG	4	C

@@ -34,6 +34,9 @@ VECINOS_CARTAS = {"standardbrawl": ["standard"], "brawl": ["duel"], "gladiator":
 VENTANAS = (60, 92, 184, 366)     # días; se amplía si hay menos de MINIMO mazos
 MINIMO = 2500
 MAX_ARQUETIPOS = 140
+# Los marcos de las versiones especiales, como en la app (`ScryfallService.isGoodDefault`): la corona de las legendarias o la lápida
+# de las que se usan desde el cementerio son del marco normal.
+VARIANTES = {"showcase", "extendedart", "inverted", "etched", "shatteredglass"}
 
 
 def clave(nombre):
@@ -62,8 +65,10 @@ def lee_cartas(ruta):
                 if n:
                     nombres.setdefault(clave(n), oid)
             eur = (c.get("prices") or {}).get("eur")
-            raro = (c.get("full_art") or c.get("promo") or c.get("border_color") not in ("black", "white") or c.get("frame_effects")
-                    or c.get("set_type") in ("memorabilia", "promo", "masterpiece") or c.get("oversized") or not c.get("nonfoil", True))
+            # «sum» (Summer Magic): casi no hay copias y su precio de Cardmarket es mentira (una Tundra, 0,25 €).
+            raro = (c.get("full_art") or c.get("promo") or c.get("border_color") not in ("black", "white") or VARIANTES & set(c.get("frame_effects") or [])
+                    or c.get("set_type") in ("memorabilia", "promo", "masterpiece") or c.get("oversized") or not c.get("nonfoil", True)
+                    or c["set"] == "sum")
             nota = ("paper" not in c.get("games", []), eur is None, bool(raro), float(eur or 0))
             if oid not in mejores or nota < mejores[oid][0]:
                 frente = c["type_line"].split(" // ")[0] if c.get("type_line") else (c.get("card_faces") or [{}])[0].get("type_line", "")
